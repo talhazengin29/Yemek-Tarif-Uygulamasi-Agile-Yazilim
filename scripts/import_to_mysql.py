@@ -53,11 +53,13 @@ for item in recipes_data:
         for malz in malzemeler:
             if isinstance(malz, dict):
                 ing_name = str(malz.get("isim", "")).strip().lower()
+                ing_cat = str(malz.get("malzeme_kategorisi", "Temel Gıda")).strip()
                 miktar = str(malz.get("miktar", "")).strip()
                 birim = str(malz.get("birim", "")).strip()
                 unit_amount = f"{miktar} {birim}".strip()
             else:
                 ing_name = str(malz).strip().lower()
+                ing_cat = "Temel Gıda"
                 unit_amount = "Yeteri kadar"
 
             if not ing_name:
@@ -68,7 +70,7 @@ for item in recipes_data:
                 cursor.execute("""
                     INSERT IGNORE INTO ingredients (ingredient_name, category)
                     VALUES (%s, %s)
-                """, (ing_name, "Genel"))
+                """, (ing_name, ing_cat))
                 
                 cursor.execute("SELECT ingredient_id FROM ingredients WHERE ingredient_name = %s", (ing_name,))
                 row = cursor.fetchone()
@@ -87,6 +89,6 @@ conn.commit()
 cursor.close()
 conn.close()
 
-print(f"=== AKTARIM TAMAMLANDI! ===")
+print("=== AKTARIM TAMAMLANDI! ===")
 print(f"- Eklenen Toplam Tarif: {len(recipes_data)}")
 print(f"- Eklenen Tekil Malzeme Sayısı: {len(ingredient_cache)}")
