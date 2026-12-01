@@ -1,5 +1,3 @@
-import pandas as pd
-
 # 1. Aynı malzemenin farklı/hatalı yazımlarını standartlaştırma sözlüğü (3. & 4. Hafta Görevi)
 INGREDIENT_SYNONYMS = {
     # Tereyağı varyasyonları ve yazım hataları
@@ -113,6 +111,8 @@ def standardize_ingredients(malzemeler):
 
 
 if __name__ == "__main__":
+    import pandas as pd
+
     # 1. Ham veriyi oku
     df = pd.read_json("data/recipes_groq_cleaned.json")
 

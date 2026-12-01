@@ -1,0 +1,86 @@
+[
+  {
+    "id": "TS-01",
+    "name": "Kahvaltı Temel Malzemelerle Yüksek Eşleşme",
+    "inputs": {
+      "user_ingredients": ["yumurta", "domates", "soğan", "tereyağı", "tuz"],
+      "min_match": 4,
+      "top_k": 10
+    },
+    "expected": {
+      "min_results": 5,
+      "must_include_recipe": "Soğanlı Domatesli Yumurta",
+      "min_matched_for_target": 5
+    }
+  },
+  {
+    "id": "TS-02",
+    "name": "Eş Anlamlı ve Hatalı Yazım Toleransı",
+    "inputs": {
+      "user_ingredients": ["yumurta", "domates", "kuru soğan", "tere yağı", "tuz"],
+      "min_match": 4,
+      "top_k": 10
+    },
+    "expected": {
+      "min_results": 5,
+      "must_include_recipe": "Soğanlı Domatesli Yumurta",
+      "min_matched_for_target": 5
+    }
+  },
+  {
+    "id": "TS-03",
+    "name": "Çoklu Filtre (Kategori + Zorluk + Pişirme Süresi)",
+    "inputs": {
+      "user_ingredients": ["domates", "soğan", "zeytinyağı", "sarımsak"],
+      "category": "ana yemek",
+      "difficulty": "kolay",
+      "max_cook_time": 30,
+      "min_match": 2,
+      "top_k": 10
+    },
+    "expected": {
+      "min_results": 1,
+      "all_category": "ana yemek",
+      "all_difficulty": "kolay",
+      "max_cook_time": 30
+    }
+  },
+  {
+    "id": "TS-04",
+    "name": "Kalori Filtresi (Düşük Kalorili Salata / Çorba)",
+    "inputs": {
+      "user_ingredients": ["domates", "salatalık", "limon suyu", "zeytinyağı"],
+      "max_calories": 350,
+      "min_match": 2,
+      "top_k": 10
+    },
+    "expected": {
+      "min_results": 1,
+      "max_calories": 350
+    }
+  },
+  {
+    "id": "TS-05",
+    "name": "Sonuç Bulunamama ve Boş Giriş Dayanıklılığı",
+    "inputs": {
+      "user_ingredients": ["ejder meyvesi", "trüf mantarı"],
+      "min_match": 1,
+      "top_k": 5
+    },
+    "expected": {
+      "exact_results": 0
+    }
+  },
+  {
+    "id": "TS-06",
+    "name": "Boş Malzeme Listesi Güvenliği",
+    "inputs": {
+      "user_ingredients": [],
+      "min_match": 1,
+      "top_k": 5
+    },
+    "expected": {
+      "exact_results": 0
+    }
+  }
+]
