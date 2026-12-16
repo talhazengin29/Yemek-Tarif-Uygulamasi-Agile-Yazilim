@@ -1,46 +1,45 @@
-# 🍲 Yapay Zeka Destekli Yemek Uygulaması - Veri Hattı (Data Pipeline), Kalori Motoru ve AI Öneri Sistemi
+# 🍲 Yapay Zeka Destekli Akıllı Yemek Uygulaması — Veri Hattı, Veritabanı, Kalori & AI Öneri Sistemi (1–8. Hafta Nihai Teslim)
 
-Bu depo (repository), uygulamanın 6 tablolu ilişkisel veritabanı şemasını, temizlenmiş ve kalori/makro değerleriyle zenginleştirilmiş veri setini, MySQL aktarım (ETL) scriptlerini, ilk sürüm AI tarif öneri motorunu ve teknik dokümantasyonları içerir.
-
-## 📊 Veri Seti ve Kalori Özeti
-* **Toplam Tarif Sayısı:** 3.320 adet (0 NaN, standartlaştırılmış Türkçe tarifler)
-* **Tekil Malzeme Sayısı:** 1.223 adet (2.666 farklı/hatalı yazım düzeltildi, 8 ana malzeme kategorisine ayrıldı)
-* **Kalori & Makro Kapsamı:** 178 temel malzeme besin referansıyla (`nutrition_reference.csv`) 29.816 malzeme satırının **%94.0'ı** birebir hesaplandı (porsiyon başı medyan: **359 kcal**)
-* **Tarif Kategorileri:** Ana Yemek, Tatlı, Salata, Çorba, Kahvaltı, Atıştırmalık, İçecek, Turşu
-* **Zorluk Seviyeleri:** Kolay, Orta, Zor
+Bu depo (repository), projenin 8 haftalık Agile/Scrum süreci boyunca **Data Analyst 1 & Data Analyst 2** kapsamında üretilen tüm veritabanı şemalarını, temizlenmiş ve kalori/etiket eklenmiş nihai veri arşivlerini, Jupyter analiz notebook'larını, AI öneri motorunu ve teknik dokümantasyonları içerir.
 
 ---
 
-## 📁 Klasör Yapısı
+## 📊 Nihai Proje Metrikleri
+* **Toplam Temiz Tarif:** `3.320` adet (`0` NaN, `0` tekrarlı tarif adı)
+* **Standart Tekil Malzeme:** `1.223` adet (`2.666` farklı/hatalı yazım 53 kuralla düzeltildi, 8 ana kategori)
+* **Kalori & Makro Motoru:** `178` temel malzeme (USDA & TürKomp) ile **%94.0** doğrudan kapsama, medyan **359 kcal/porsiyon**
+* **Beslenme & Alerjen Etiketleri:** `1.935` vejetaryen, `762` etli, `590` vegan, `33` pesketaryen · `8` alerjen grubu (`1.353` glutensiz tarif)
+* **Veritabanı Mimarisi:** **8 tablo + 1 VIEW** (`recipes`, `ingredients`, `ingredient_nutrition`, `recipe_ingredients`, `users`, `user_favorites`, `user_preferences`, `meal_records`, `v_daily_calorie_summary`)
+* **Otomatik Doğrulama:** `scripts/test_recommender.py` (**9/9 PASS**) + 2 çalıştırılmış Jupyter Notebook
+
+---
+
+## 📁 Nihai Klasör Yapısı (8 Hafta Tamamlandı)
 
 ```text
 yemek-tarifi-projesi/
-│
-├── schema.sql                         # 6 tablolu 3NF MySQL şeması (recipes, ingredients, ingredient_nutrition, recipe_ingredients, users, user_favorites)
-├── standardize_db.sql                 # Canlı MySQL veritabanında malzeme standartlaştırma, kategorilendirme ve eşleştirme testi sorguları
-├── add_calories_db.sql                # Mevcut MySQL tablolarına kalori/makro sütunları ve ingredient_nutrition tablosu ekleme sorguları
-├── TECH_STACK_AND_ARCHITECTURE.md     # Teknoloji yığını, AI kütüphane seçenekleri ve sistem mimarisi diyagramı
-├── DATA_SOURCES.md                    # Açık veri kaynakları listesi (tarif + kalori), format seçimi ve JSON+CSV birleştirme planı
-├── AI_RECOMMENDER.md                  # AI tarif öneri algoritması ve Backend FastAPI entegrasyon dokümantasyonu
-├── DATA_QUALITY_AND_TEST_REPORT.md    # 1-4. Hafta Veri Kalitesi Değerlendirme ve Test Senaryoları Raporu
-├── README.md                          # Proje kurulum ve kullanım kılavuzu
-├── CONTEXT.md                         # AI asistan için proje hafıza dosyası
+├── database/                   # create_tables.sql, user_preferences.sql, meal_records.sql, er_diagram.png
+├── ai-data/                    # processed_recipes.csv, data_preprocessing.py
 ├── data/
-│   ├── recipes_groq_cleaned.json      # Ham veri seti
-│   ├── recipes_cleaned_final.json     # Temizlenmiş ve standartlaştırılmış veri seti
-│   ├── nutrition_reference.csv        # 178 temel malzeme için 100g bazlı kalori/makro referans tablosu
-│   ├── recipes_with_calories.json     # Kalori ve makro besin değerleri eklenmiş nihai veri seti (3.320 tarif)
-│   ├── calorie_outliers.csv           # Kalori uç değer (<20 veya >1500 kcal) kontrol raporu
-│   ├── sample_recipes.json            # 8 kategorinin tamamından 20 adet örnek tarif dosyası
-│   └── recommender_test_cases.json    # Öneri algoritması otomatik test verileri (TS-01 - TS-06)
-└── scripts/
-    ├── check_data.py                  # Veri keşif ve eksik değer analizi scripti
-    ├── clean_data.py                  # Eksik verileri (NaN) doldurma, malzeme standartlaştırma ve kategorilendirme scripti
-    ├── nutrition.py                   # Birim -> gram dönüşümü ve kalori/makro hesaplama modülü
-    ├── add_calories.py                # JSON tarif verisiyle CSV kalori referansını birleştiren script
-    ├── import_to_mysql.py             # Nihai veriyi (kalori dahil) 6 tablolu MySQL veritabanına aktaran ETL scripti
-    ├── recommender.py                 # IDF ağırlıklı tarif öneri algoritması ve AI sohbet bağlamı (RAG context) üreticisi
-    └── test_recommender.py            # Öneri algoritması otomatik test çalıştırıcısı (7/7 PASS)
+│   ├── raw/                    # recipes-raw.csv
+│   ├── processed/              # recipes-cleaned.csv, calorie-data.csv
+│   ├── final/                  # recipes-final.csv, ingredients-final.csv, calories-final.csv
+│   ├── final-dataset/          # DA1 8. hafta nihai veri arşivi (6 dosya)
+│   ├── final-data-archive/     # DA2 8. hafta nihai analiz & test arşivi (5 dosya)
+│   └── *.csv / *.xlsx / *.json # nutrition_reference.csv, recipe-tags.csv, allergen-tags.csv, allergen-list.csv,
+│                               # difficulty-levels.csv, recommendation-tags.csv, final-recommendation-dataset.csv,
+│                               # sample-recipes.csv, sample-ingredients.csv, calorie-validation-cases.csv,
+│                               # recommendation-test-cases.csv, recommendation-errors.csv, *.xlsx, recipes_with_calories.json
+├── notebooks/                  # initial-recommendation-analysis.ipynb, calorie-analysis.ipynb (çıktılarıyla doğrulandı)
+├── scripts/                    # check_data.py, clean_data.py, labeling.py, nutrition.py, add_calories.py,
+│                               # recommender.py (v2), test_recommender.py (9/9 PASS), import_to_mysql.py
+├── docs/                       # 1–8. hafta tüm Data Analyst 1 & 2, veritabanı, kalori ve AI dokümanları (36+ dosya)
+├── schema.sql                  # Ana MySQL şeması
+├── standardize_db.sql          # Canlı MySQL malzeme standartlaştırma sorgusu
+├── add_calories_db.sql         # Canlı MySQL kalori sütunları ekleme sorgusu
+├── er_diagram.png              # DBeaver ER diyagramı
+├── CONTEXT.md                  # AI asistan proje hafıza dosyası
+└── README.md                   # Proje ana kılavuzu
 ```
 
 ---
@@ -50,6 +49,6 @@ yemek-tarifi-projesi/
 # 1. Kalori ve besin değerlerini hesapla
 python scripts/add_calories.py
 
-# 2. Öneri algoritmasını ve test senaryolarını çalıştır (7/7 PASS)
+# 2. Öneri motoru otomatik testlerini çalıştır (9/9 PASS)
 python scripts/test_recommender.py
 ```

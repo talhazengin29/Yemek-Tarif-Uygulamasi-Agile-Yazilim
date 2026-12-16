@@ -82,5 +82,35 @@
     "expected": {
       "exact_results": 0
     }
+  },
+  {
+    "id": "TS-07",
+    "name": "Alerjen Eleme (Süt ve Gluten Hariç)",
+    "inputs": {
+      "user_ingredients": ["domates", "patates", "soğan", "zeytinyağı"],
+      "excluded_allergens": ["sut", "gluten"],
+      "max_calories": 500,
+      "min_match": 2,
+      "top_k": 10
+    },
+    "expected": {
+      "min_results": 1,
+      "forbidden_allergens": ["sut", "gluten"],
+      "max_calories": 500
+    }
+  },
+  {
+    "id": "TS-08",
+    "name": "Vegan Beslenme Tercihi Filtresi",
+    "inputs": {
+      "user_ingredients": ["domates", "biber", "soğan", "zeytinyağı", "sarımsak"],
+      "diet_type": "vegan",
+      "min_match": 2,
+      "top_k": 10
+    },
+    "expected": {
+      "min_results": 1,
+      "all_diet_type": "vegan"
+    }
   }
 ]

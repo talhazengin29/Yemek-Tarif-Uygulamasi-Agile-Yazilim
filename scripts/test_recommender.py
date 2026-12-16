@@ -49,6 +49,12 @@ def run_tests():
             errors.append("Maksimum pişirme süresi filtresi ihlal edildi.")
         if "max_calories" in exp and any(r["porsiyon_basi_kalori_kcal"] > exp["max_calories"] for r in recs):
             errors.append("Maksimum kalori filtresi ihlal edildi.")
+        if "forbidden_allergens" in exp:
+            forbidden = set(exp["forbidden_allergens"])
+            if any(set(r.get("alerjenler", [])) & forbidden for r in recs):
+                errors.append("Alerjen eleme filtresi ihlal edildi.")
+        if "all_diet_type" in exp and any(r.get("beslenme_turu") != exp["all_diet_type"] for r in recs):
+            errors.append("Beslenme türü filtresi ihlal edildi.")
 
         if errors:
             failed += 1
@@ -64,10 +70,10 @@ def run_tests():
     ctx = engine.build_ai_context("Soğanlı Domatesli Yumurta")
     if ctx and "Porsiyon Başı Besin Değeri" in ctx and "Yapılış Adımları" in ctx:
         passed += 1
-        print("[PASS] TS-07 - AI Sohbet Asistanı Bağlam (Context) Üretimi")
+        print("[PASS] TS-09 - AI Sohbet Asistanı Bağlam (Context) Üretimi")
     else:
         failed += 1
-        print("[FAIL] TS-07 - AI Sohbet Asistanı Bağlam (Context) Üretimi")
+        print("[FAIL] TS-09 - AI Sohbet Asistanı Bağlam (Context) Üretimi")
 
     print(f"\nÖZET: {passed} geçti, {failed} kaldı.")
     sys.exit(1 if failed else 0)

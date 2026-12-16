@@ -1,0 +1,6 @@
+error_id,scenario,input_summary,observed_issue,severity,status,resolution
+ERR-01,Farkli yazimli malzeme girisi,"yumurta, kuru sogan, tere yagi",Standartlastirma oncesi Soganli Domatesli Yumurta 5 yerine 4 eslesme veriyordu,Yuksek,Cozuldu,53 kuralli INGREDIENT_SYNONYMS sozlugu eklendi (5/5 eslesme)
+ERR-02,Yuzde odakli siralama yanliligi,"5 kahvalti malzemesi girisi",3/3 Sade Omlet 5/7 Soganli Domatesli Yumurta onune geciyordu,Orta,Cozuldu,"Siralama once eslesen_malzeme_sayisi, sonra eslesme_yuzdesi ve IDF oldu"
+ERR-03,Etli/vejetaryen yanlis etiketleme,"kuzu kulagi ve koftelik bulgur iceren tarifler",Kelime parcasi eslesmesi nedeniyle bitkisel tarifler etli isaretlenebiliyordu,Yuksek,Cozuldu,labeling.py icine MEAT_EXCEPTIONS ve tam kelime kontrolu eklendi
+ERR-04,UTF-8 BOM CSV okuma hatasi,"calorie-analysis.ipynb CSV okuma",PowerShell UTF-8 BOM nedeniyle ilk sutun adi KeyError veriyordu,Orta,Cozuldu,Notebooklarda encoding=utf-8-sig kullanilarak dogrulandi
+ERR-05,Tepsi tatlilarinda porsiyon varsayimi,"Porsiyonu bos olan 54 yuksek kalorili tatli",Varsayilan 4 kisilik bolumu nedeniyle >1500 kcal uc deger olusuyor,Dusuk,Acik (7. Hafta),"calories-final.csv icinde is_outlier=True isaretlendi, 7. haftada 8-10 kisilik guncellenecek"
