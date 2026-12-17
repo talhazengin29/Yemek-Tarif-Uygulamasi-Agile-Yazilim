@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "Tarif API",
+    "description": "Ortak Postman koleksiyonu. {{baseUrl}} seçili ortamdan (Lokal / Test / Canlı) gelir.\nTester'ın senaryolarıyla birleştirilir; uç noktalar docs/api-docs.md ile güncel tutulur.\nAuth istekleri TASLAKTIR: yol ve gövde alanlarını backend dokümanına göre güncelle.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [{ "key": "token", "value": "{{token}}", "type": "string" }]
+  },
+  "item": [
+    {
+      "name": "Sistem",
+      "item": [
+        {
+          "name": "Sağlık kontrolü",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/api/health", "host": ["{{baseUrl}}"], "path": ["api", "health"] }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 döner', () => pm.response.to.have.status(200));",
+                  "pm.test('2 saniyeden kısa sürer', () => pm.expect(pm.response.responseTime).to.be.below(2000));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kimlik doğrulama (taslak)",
+      "item": [
+        {
+          "name": "Kayıt ol",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Test Kullanıcı\",\n  \"email\": \"test+{{$timestamp}}@example.com\",\n  \"password\": \"Test1234!\"\n}"
+            },
+            "url": { "raw": "{{baseUrl}}/api/auth/register", "host": ["{{baseUrl}}"], "path": ["api", "auth", "register"] }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('201 veya 200 döner', () => pm.expect(pm.response.code).to.be.oneOf([200, 201]));",
+                  "const body = JSON.parse(pm.request.body.raw);",
+                  "pm.environment.set('testEmail', body.email);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Giriş yap",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"Test1234!\"\n}" },
+            "url": { "raw": "{{baseUrl}}/api/auth/login", "host": ["{{baseUrl}}"], "path": ["api", "auth", "login"] }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('200 döner', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "const token = json.token || (json.data && json.data.token);",
+                  "pm.test('token gelir', () => pm.expect(token).to.be.a('string'));",
+                  "if (token) pm.environment.set('token', token);"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

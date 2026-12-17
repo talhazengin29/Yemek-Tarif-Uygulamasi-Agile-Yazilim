@@ -1,0 +1,19 @@
+# Veritabanı scriptlerinin çalıştırılma sırası (DevOps yönetir).
+#
+# - Her satır, database/ klasörüne göre bir dosya adıdır. # sonrası yorumdur.
+# - Yeni bir SQL dosyası eklediğinde buraya DOĞRU SIRAYLA ekle:
+#   yabancı anahtar (FOREIGN KEY) verilen tablo, referans aldığı tablodan SONRA gelir.
+# - Scriptler tekrar çalıştırılabilir olmalı: CREATE TABLE IF NOT EXISTS kullan.
+# - "USE ..." ve "CREATE DATABASE ..." satırları db-init.sh tarafından atlanır;
+#   hedef veritabanı ortama göre seçilir (lokal recipe_app_db, test recipe_app_test, canlı recipe_app_prod).
+# - Test/canlıya gitmiş bir dosya DEĞİŞTİRİLMEZ; değişiklik için yeni dosya eklenip en alta yazılır.
+# - Bu dosya lokal Docker, CI ve test/canlı kurulumda aynı şekilde kullanılır.
+
+create_tables.sql       # recipes, ingredients, ingredient_nutrition, recipe_ingredients, users, user_favorites
+user_preferences.sql    # users tablosuna bağlı
+meal_records.sql        # users + recipes tablolarına bağlı, v_daily_calorie_summary view'ı
+
+# Listeye BİLEREK alınmayanlar (repo kökünde):
+# - schema.sql           -> database/create_tables.sql ile birebir aynı (kopya)
+# - add_calories_db.sql  -> eklediği kolonlar create_tables.sql'de zaten var; çalıştırılırsa "Duplicate column" hatası verir
+# - standardize_db.sql   -> tek seferlik veri düzeltme scripti

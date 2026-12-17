@@ -1,0 +1,17 @@
+# Shell scriptleri Linux konteynerlerinde / GitHub Actions'ta çalışır.
+# Windows'ta CRLF ile kaydedilirse "bad interpreter: /bin/bash^M" hatası verir; bu yüzden her zaman LF.
+*.sh text eol=lf
+
+# Not: Global "* text=auto eol=lf" bilerek eklenmedi; repodaki mevcut CSV'ler CRLF ile
+# commit'lendiği için global kural onları "değişmiş" gösterirdi.
+
+# İkili dosyalar (diff/merge yapılmaz)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.fig binary
+*.pptx binary
+*.xlsx binary

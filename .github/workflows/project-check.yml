@@ -1,0 +1,244 @@
+# Her push ve Pull Request'te çalışan temel kontroller.
+# Açıklama: docs/automated-checks.md
+name: Proje Kontrolü
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  secrets:
+    name: Gizli bilgi taraması
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Repoda .env dosyası olmamalı
+        run: |
+          found="$(git ls-files | grep -E '(^|/)\.env($|\.)' | grep -v '\.env\.example$' || true)"
+          if [ -n "$found" ]; then
+            echo "::error::Repoda .env dosyası var, hemen kaldırın ve şifreleri değiştirin: $found"
+            exit 1
+          fi
+          echo ".env dosyası yok ✓"
+
+      - name: gitleaks (şifre/token taraması)
+        run: |
+          docker run --rm -v "$PWD:/repo" \
+            -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory -e GIT_CONFIG_VALUE_0=/repo \
+            ghcr.io/gitleaks/gitleaks:latest git /repo --redact --no-banner -v
+
+  database-backend:
+    name: Veritabanı şeması + backend başlatma
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: recipe_app_ci
+          MYSQL_USER: tarif_app
+          MYSQL_PASSWORD: ci_password
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -proot --silent"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=30
+    env:
+      NODE_ENV: test
+      PORT: "3000"
+      DB_HOST: 127.0.0.1
+      DB_PORT: "3306"
+      DB_NAME: recipe_app_ci
+      DB_USER: tarif_app
+      DB_PASSWORD: ci_password
+      JWT_SECRET: ci-only-secret-used-nowhere-else-0123456789
+      CORS_ORIGIN: http://localhost:8080
+      LOG_LEVEL: info
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: SQL şemasını boş veritabanına kur (schema-order.txt)
+        env:
+          MYSQL_PWD: root
+        run: |
+          bash devops/scripts/db-init.sh database -h 127.0.0.1 -P 3306 -uroot recipe_app_ci
+          echo "Oluşan tablolar:"
+          mysql -h 127.0.0.1 -uroot -N -e "SHOW TABLES" recipe_app_ci
+
+      - name: Backend dili algıla (package.json → node, requirements.txt/pyproject.toml → python)
+        id: backend
+        run: |
+          if [ -f backend/package.json ]; then
+            runtime=node
+          elif [ -f backend/requirements.txt ] || [ -f backend/pyproject.toml ]; then
+            runtime=python
+          else
+            runtime=none
+            echo "::notice::backend/package.json veya backend/requirements.txt henüz yok, backend kontrolleri atlandı"
+          fi
+          echo "Backend: $runtime"
+          echo "runtime=$runtime" >> "$GITHUB_OUTPUT"
+
+      # ---------- Node.js ----------
+      - uses: actions/setup-node@v4
+        if: steps.backend.outputs.runtime == 'node'
+        with:
+          node-version: 24
+
+      - name: "[node] Bağımlılıkları kur"
+        if: steps.backend.outputs.runtime == 'node'
+        working-directory: backend
+        run: if [ -f package-lock.json ]; then npm ci; else npm install; fi
+
+      - name: "[node] Lint (varsa)"
+        if: steps.backend.outputs.runtime == 'node'
+        working-directory: backend
+        run: npm run lint --if-present
+
+      - name: "[node] Testler (varsa)"
+        if: steps.backend.outputs.runtime == 'node'
+        working-directory: backend
+        run: |
+          if node -e 'const t=(require("./package.json").scripts||{}).test; process.exit(t && !/no test specified/.test(t) ? 0 : 1)'; then
+            npm test
+          else
+            echo "::notice::backend'de test scripti yok, atlandı"
+          fi
+
+      # ---------- Python (FastAPI) ----------
+      - uses: actions/setup-python@v5
+        if: steps.backend.outputs.runtime == 'python'
+        with:
+          python-version: "3.12"
+
+      - name: "[python] Bağımlılıkları kur"
+        if: steps.backend.outputs.runtime == 'python'
+        working-directory: backend
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; else pip install .; fi
+
+      - name: "[python] Testler (varsa)"
+        if: steps.backend.outputs.runtime == 'python'
+        working-directory: backend
+        run: |
+          if [ -d tests ]; then
+            pip install pytest
+            python -m pytest -q
+          else
+            echo "::notice::backend/tests klasörü yok, testler atlandı"
+          fi
+
+      # ---------- Ortak: başlat + sağlık kontrolü ----------
+      - name: Backend'i başlat ve /api/health kontrol et
+        if: steps.backend.outputs.runtime != 'none'
+        working-directory: backend
+        env:
+          RUNTIME: ${{ steps.backend.outputs.runtime }}
+          APP_MODULE: ${{ vars.APP_MODULE }}
+        run: |
+          if [ "$RUNTIME" = node ]; then
+            npm start > ../backend.log 2>&1 &
+          else
+            module="$APP_MODULE"
+            if [ -z "$module" ]; then
+              if [ -f app/main.py ]; then module=app.main:app
+              elif [ -f main.py ]; then module=main:app
+              else
+                echo "::error::Uygulama modülü bulunamadı. backend/app/main.py veya backend/main.py olmalı ya da repo değişkeni APP_MODULE tanımlanmalı"
+                exit 1
+              fi
+            fi
+            echo "uvicorn $module"
+            python -m uvicorn "$module" --host 0.0.0.0 --port "$PORT" > ../backend.log 2>&1 &
+          fi
+          for _ in $(seq 1 30); do
+            if curl -fsS "http://localhost:${PORT}/api/health"; then
+              echo
+              echo "Backend ayakta ✓"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "::error::Backend 60 saniye içinde /api/health için 200 dönmedi"
+          echo "----- backend log -----"
+          cat ../backend.log
+          exit 1
+
+  frontend:
+    name: Frontend dosya kontrolü
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Kırık bağlantı, JS söz dizimi, temel HTML kontrolü
+        run: node devops/scripts/check-frontend.mjs frontend
+
+  python:
+    name: Python söz dizimi + script testleri (AI / veri)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: py_compile
+        run: |
+          mapfile -t files < <(git ls-files '*.py')
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "::notice::Python dosyası yok, atlandı"
+            exit 0
+          fi
+          python -m py_compile "${files[@]}"
+          echo "${#files[@]} Python dosyası derlendi ✓"
+
+      - name: scripts/test_*.py (veri/AI testleri)
+        run: |
+          shopt -s nullglob
+          tests=(scripts/test_*.py)
+          if [ "${#tests[@]}" -eq 0 ]; then
+            echo "::notice::scripts/test_*.py yok, atlandı"
+            exit 0
+          fi
+          for t in "${tests[@]}"; do
+            echo "::group::$t"
+            python "$t"
+            echo "::endgroup::"
+          done
+
+  notify:
+    name: Hata bildirimi
+    needs: [secrets, database-backend, frontend, python]
+    if: failure() && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    env:
+      WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+    steps:
+      - name: Discord'a bildir (DISCORD_WEBHOOK_URL tanımlıysa)
+        if: env.WEBHOOK != ''
+        env:
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          ACTOR: ${{ github.actor }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          msg="❌ **$REPO** · \`$BRANCH\` dalında kontroller başarısız (push: $ACTOR)\n$RUN_URL"
+          jq -n --arg c "$(printf '%b' "$msg")" '{content: $c}' |
+            curl -fsS -H "Content-Type: application/json" -d @- "$WEBHOOK"
