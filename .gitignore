@@ -1,0 +1,43 @@
+# ---- Gizli bilgiler (ASLA commit etme) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ---- Node.js ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+coverage/
+dist/
+build/
+
+# ---- Python (AI / veri scriptleri) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- Veritabanı yedekleri ve dökümleri ----
+backups/
+*.sql.gz
+*.sql.gz.gpg
+*.dump
+
+# ---- Loglar ----
+logs/
+*.log
+
+# ---- İşletim sistemi / editör ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp

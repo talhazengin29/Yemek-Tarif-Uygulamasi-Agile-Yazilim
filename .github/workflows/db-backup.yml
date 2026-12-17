@@ -1,0 +1,117 @@
+# Test (ve Hafta 7'den itibaren canlı) veritabanının günlük yedeği.
+# 1) mysqldump ile yedek alır  2) Runner içindeki boş MySQL'e geri yükleyip doğrular
+# 3) Şifreler (gpg AES256)      4) GitHub Actions artifact olarak saklar
+# Açıklama: devops/backup-plan.md
+# Not: Zamanlanmış (schedule) workflow'lar sadece varsayılan dalda (main) çalışır.
+name: Veritabanı Yedeği
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # her gün 00:00 UTC = 03:00 Türkiye
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Yedeklenecek ortam"
+        required: true
+        type: choice
+        options: [test, production]
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    name: Yedek (${{ matrix.env }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        env: ${{ fromJSON(github.event_name == 'workflow_dispatch' && format('["{0}"]', inputs.environment) || '["test","production"]') }}
+    services:
+      verify:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: root
+        ports:
+          - 3307:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -proot --silent"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=30
+    env:
+      DB_HOST: ${{ matrix.env == 'production' && secrets.PROD_DB_HOST || secrets.TEST_DB_HOST }}
+      DB_PORT: ${{ matrix.env == 'production' && secrets.PROD_DB_PORT || secrets.TEST_DB_PORT }}
+      DB_USER: ${{ matrix.env == 'production' && secrets.PROD_DB_USER || secrets.TEST_DB_USER }}
+      DB_PASSWORD: ${{ matrix.env == 'production' && secrets.PROD_DB_PASSWORD || secrets.TEST_DB_PASSWORD }}
+      DB_NAME: ${{ matrix.env == 'production' && secrets.PROD_DB_NAME || secrets.TEST_DB_NAME }}
+      DB_SSL: "true"
+      BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+    steps:
+      - name: Ortam tanımlı mı?
+        id: cfg
+        run: |
+          if [ -z "$DB_HOST" ]; then
+            echo "::notice::${{ matrix.env }} için DB secret'ları tanımlı değil, atlandı"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ -z "$BACKUP_PASSPHRASE" ]; then
+            echo "::error::BACKUP_PASSPHRASE secret'ı tanımlı değil; şifresiz yedek yüklenmez"
+            exit 1
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.skip == 'false'
+
+      - name: Yedek al, geri yükleyerek doğrula, şifrele
+        if: steps.cfg.outputs.skip == 'false'
+        id: backup
+        run: |
+          set -euo pipefail
+          . devops/scripts/_db-common.sh
+          db_setup remote
+
+          # Kaynak tablo/satır sayıları
+          table_counts "$DB_USER" "$DB_PASSWORD" "$DB_NAME" | LC_ALL=C sort > source.tsv
+
+          # Yedek
+          FILE="$(bash devops/scripts/db-backup.sh remote out | tail -n 1)"
+
+          # Runner'daki boş MySQL'e geri yükle
+          CONN_ARGS=(-h 127.0.0.1 -P 3307)
+          mysql_as root root -e "CREATE DATABASE verify CHARACTER SET utf8mb4" </dev/null
+          gunzip -c "$FILE" | mysql_as root root verify
+          table_counts root root verify | LC_ALL=C sort > restored.tsv
+
+          if ! diff <(cut -f1 source.tsv) <(cut -f1 restored.tsv); then
+            echo "::error::Geri yüklenen yedekte tablolar eksik/farklı"
+            exit 1
+          fi
+          if ! diff source.tsv restored.tsv; then
+            echo "::warning::Satır sayılarında fark var (yedek sırasında yazma olmuş olabilir)"
+          fi
+
+          # Şifrele, şifresiz dosyayı sil
+          gpg --batch --yes --symmetric --cipher-algo AES256 \
+              --passphrase "$BACKUP_PASSPHRASE" -o "$FILE.gpg" "$FILE"
+          rm -f "$FILE"
+
+          {
+            echo "### Yedek: ${{ matrix.env }} ($DB_NAME)"
+            echo
+            echo "- Dosya: \`$(basename "$FILE").gpg\` ($(du -h "$FILE.gpg" | cut -f1))"
+            echo "- Geri yükleme doğrulaması: ✅"
+            echo
+            echo "| Tablo | Satır |"
+            echo "|---|---|"
+            awk -F'\t' '{ printf "| %s | %s |\n", $1, $2 }' restored.tsv
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.cfg.outputs.skip == 'false'
+        with:
+          name: db-backup-${{ matrix.env }}-${{ github.run_id }}
+          path: out/*.gpg
+          retention-days: 30
+          if-no-files-found: error

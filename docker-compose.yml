@@ -1,0 +1,61 @@
+# Lokal geliştirme ortamı.
+#   Sadece veritabanı:        docker compose up -d db
+#   Backend + frontend dahil: docker compose --profile full up -d --build
+# Ayrıntılar: docs/development-setup.md
+name: tarif-projesi
+
+services:
+  db:
+    image: mysql:8.4
+    container_name: tarif-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?.env dosyasinda MYSQL_ROOT_PASSWORD tanimli olmali}
+      MYSQL_DATABASE: ${DB_NAME:-recipe_app_db}
+      MYSQL_USER: ${DB_USER:-tarif_app}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?.env dosyasinda DB_PASSWORD tanimli olmali}
+      TZ: Europe/Istanbul
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    ports:
+      - "${DB_PORT:-3306}:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      # SQL scriptleri + çalıştırma sırası (database/schema-order.txt)
+      - ./database:/database:ro
+      - ./devops/scripts:/devops-scripts:ro
+      # Volume BOŞKEN (ilk açılışta) şemayı otomatik kurar
+      - ./devops/docker/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  backend:
+    profiles: ["full"]
+    build:
+      context: ./backend
+      # .env içindeki BACKEND_RUNTIME'a göre: node -> backend.node.Dockerfile, python -> backend.python.Dockerfile
+      dockerfile: ../devops/docker/backend.${BACKEND_RUNTIME:-node}.Dockerfile
+    env_file: .env
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    profiles: ["full"]
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./frontend:/usr/share/nginx/html:ro
+
+volumes:
+  db_data:

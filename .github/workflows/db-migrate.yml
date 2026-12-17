@@ -1,0 +1,35 @@
+# Test veya canlı veritabanına şemayı uygular (database/schema-order.txt).
+# Sadece elle çalışır: Actions → "Veritabanı Şeması Uygula" → Run workflow
+name: Veritabanı Şeması Uygula
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Hedef ortam"
+        required: true
+        type: choice
+        options: [test, production]
+
+permissions:
+  contents: read
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.environment == 'production' && 'main' || 'develop' }}
+
+      - name: Şemayı uygula
+        env:
+          DB_HOST: ${{ inputs.environment == 'production' && secrets.PROD_DB_HOST || secrets.TEST_DB_HOST }}
+          DB_PORT: ${{ inputs.environment == 'production' && secrets.PROD_DB_PORT || secrets.TEST_DB_PORT }}
+          DB_USER: ${{ inputs.environment == 'production' && secrets.PROD_DB_USER || secrets.TEST_DB_USER }}
+          MYSQL_PWD: ${{ inputs.environment == 'production' && secrets.PROD_DB_PASSWORD || secrets.TEST_DB_PASSWORD }}
+          DB_NAME: ${{ inputs.environment == 'production' && secrets.PROD_DB_NAME || secrets.TEST_DB_NAME }}
+        run: |
+          bash devops/scripts/db-init.sh database \
+            -h "$DB_HOST" -P "${DB_PORT:-3306}" -u "$DB_USER" --ssl-mode=REQUIRED "$DB_NAME"
