@@ -1,0 +1,75 @@
+@font-face { font-family:Figtree; font-style:normal; font-weight:400 800; font-display:swap;
+  src:url('../assets/fonts/figtree-latin-ext.woff2') format('woff2');
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF }
+@font-face { font-family:Figtree; font-style:normal; font-weight:400 800; font-display:swap;
+  src:url('../assets/fonts/figtree-latin.woff2') format('woff2');
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD }
+
+:root {
+  color-scheme:light;
+  --ink:#1f1b16; --muted:#6b6358; --line:#e7e1d7; --soft:#f6f2eb;
+  --accent:#f59a1b; --accent-strong:#e08600; --accent-ink:#a64f00; --band:#ffb53d;
+  --heart:#cf3d26; --radius:12px;
+  font-family:Figtree, "Segoe UI", system-ui, sans-serif;
+  font-size:16.5px; line-height:1.55; color:var(--ink); background:#fff;
+}
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; overflow-x:clip }
+a { color:inherit; text-decoration:none }
+button,input,select,textarea { font:inherit }
+button,a,input,select,textarea { -webkit-tap-highlight-color:transparent }
+button { cursor:pointer }
+button:disabled { cursor:wait; opacity:.6 }
+:focus-visible { outline:3px solid var(--accent-ink); outline-offset:2px }
+h1,h2,h3,p { margin:0 }
+h1,h2,h3 { line-height:1.1; letter-spacing:-.02em; font-weight:800 }
+h1 { font-size:clamp(2.1rem,4vw,3.25rem) }
+h2 { font-size:clamp(1.4rem,2.2vw,1.8rem); font-weight:750 }
+h3 { font-size:1.12rem; font-weight:700 }
+p { color:var(--muted) }
+svg { flex-shrink:0; vertical-align:middle }
+.skip { position:absolute; left:1rem; top:-5rem; z-index:30; padding:.6rem 1rem; background:#fff }
+.skip:focus { top:1rem }
+
+.site-header { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10 }
+.header-inner { max-width:1240px; min-height:68px; padding:0 32px; margin:auto; display:flex; align-items:center; gap:36px }
+.brand { display:inline-flex; align-items:center; gap:8px; font-size:1.35rem; font-weight:800; letter-spacing:-.03em; white-space:nowrap }
+.brand-mark { color:var(--accent-ink); display:grid }
+.desktop-nav { display:flex; align-items:stretch; gap:22px; align-self:stretch }
+.nav-link { display:flex; align-items:center; font-size:.97rem; font-weight:600; color:var(--muted); white-space:nowrap; border-bottom:3px solid transparent; padding-top:3px }
+.nav-link:hover { color:var(--ink) }
+.nav-link.active { color:var(--ink); border-bottom-color:var(--accent) }
+.account-links { margin-left:auto; display:flex; align-items:center }
+.mobile-dock { display:none }
+
+main { width:min(1176px,calc(100% - 64px)); margin:0 auto; padding:36px 0 80px; min-height:65vh }
+.page-heading { margin:0 0 28px; max-width:720px }
+.page-heading h1 { margin-bottom:8px }
+.page-heading p { font-size:1.05rem }
+.back-link { display:inline-flex; gap:6px; align-items:center; color:var(--muted); font-weight:600; margin-bottom:14px }
+.back-link:hover { color:var(--ink) }
+
+/* Ana sayfa: kenardan kenara düz renk bandı, işin kendisi (malzeme araması) ortada */
+.hero { margin:-36px calc(50% - 50vw) 0; background:var(--band) }
+.hero-inner { max-width:1176px; width:calc(100% - 64px); margin:auto; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); align-items:center; gap:24px }
+.hero-copy { padding:52px 0 }
+.hero h1 { font-size:clamp(2.6rem,5.4vw,4.4rem); line-height:1; letter-spacing:-.035em }
+.hero p { color:#3b2a12; font-size:1.12rem; max-width:470px; margin:14px 0 22px }
+.hero .inline-form input { border-color:#fff; min-height:50px }
+.hero .chip { background:#fff; color:var(--ink) }
+.hero-actions,.actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center }
+.hero-actions { margin-top:16px }
+.hero-actions .text-link { color:var(--ink) }
+.hero-art { display:grid; place-items:center }
+.hero-art img { width:100%; max-width:560px; height:auto; display:block }
+
+.section { margin-top:48px }
+.section-head { display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:8px }
+.text-link { display:inline-flex; align-items:center; gap:6px; font-weight:700; color:var(--accent-ink) }
+.text-link:hover { text-decoration:underline; text-underline-offset:3px }
+.panel { background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:24px }
+.stack { display:grid; gap:18px }
+.two-col { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px; align-items:start }
+.layout-aside { display:grid; grid-template-columns:minmax(240px,290px) minmax(0,1fr); gap:32px; align-items:start }
+.muted { color:var(--muted) }
+footer { border-top:1px solid var(--line); padding:24px 32px; color:var(--muted); font-size:.92rem }

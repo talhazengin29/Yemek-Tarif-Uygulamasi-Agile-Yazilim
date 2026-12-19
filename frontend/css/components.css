@@ -1,0 +1,77 @@
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:10px 18px; border:1px solid var(--line); border-radius:10px; font-weight:650; line-height:1.3; background:#fff; color:var(--ink) }
+.btn:hover { border-color:#cfc6b8 }
+.btn.primary { background:var(--accent); border-color:var(--accent); color:var(--ink) }
+.btn.primary:hover { background:var(--accent-strong); border-color:var(--accent-strong) }
+.btn.dark { background:var(--ink); border-color:var(--ink); color:#fff }
+.btn.dark:hover { background:#000 }
+.btn.secondary { background:#fff; border-color:#cfc6b8 }
+.btn.ghost { background:transparent; border-color:transparent; color:var(--muted) }
+.btn.ghost:hover { color:var(--ink); background:var(--soft) }
+.btn.small { min-height:36px; padding:6px 12px; font-size:.92rem }
+.icon-btn { width:44px; height:44px; display:grid; place-items:center; border:0; border-radius:50%; background:transparent; color:#a39a8c }
+.icon-btn:hover { color:var(--heart); background:#fbeeea }
+.icon-btn.saved { color:var(--heart) }
+.icon-btn.saved svg { fill:currentColor }
+
+/* Tarif listesi: yemek kitabı dizini gibi; sahte görsel yok, karar için gereken bilgi önde */
+.recipe-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:40px; border-bottom:1px solid var(--line) }
+.recipe-row { position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto auto; align-items:center; gap:14px; padding:16px 0; border-top:1px solid var(--line) }
+.recipe-row:hover .rr-title { color:var(--accent-ink) }
+.rr-title { font-size:1.14rem; font-weight:700; line-height:1.25 }
+.rr-title::after { content:''; position:absolute; inset:0 }
+.rr-meta { font-size:.93rem; margin-top:3px }
+.rr-match { font-size:.9rem; margin-top:6px; color:var(--muted) }
+.rr-match b { color:var(--accent-ink) }
+.rr-kcal { text-align:right; line-height:1.1 }
+.rr-kcal strong { display:block; font-size:1.25rem; font-weight:750; font-variant-numeric:tabular-nums }
+.rr-kcal span { font-size:.8rem; color:var(--muted) }
+.recipe-row .icon-btn { position:relative; z-index:1 }
+.list-count { font-size:.95rem; margin-bottom:6px }
+
+.pill { display:inline-flex; align-items:center; gap:5px; background:var(--soft); color:var(--ink); font-size:.85rem; font-weight:600; padding:4px 10px; border-radius:6px }
+.state,.loading { display:grid; justify-items:center; text-align:center; gap:8px; padding:40px 20px; border:1px dashed #d8d0c3; border-radius:var(--radius) }
+.state p { max-width:520px }
+.state-icon { color:var(--accent-ink) }
+.loading { color:var(--muted); grid-auto-flow:column; justify-content:center; align-items:center; border-style:solid; border-color:transparent }
+.spinner { display:block; width:20px; height:20px; border:3px solid var(--line); border-top-color:var(--accent-ink); border-radius:50%; animation:spin .8s linear infinite }
+@keyframes spin { to { transform:rotate(360deg) } }
+#notifications { position:fixed; top:82px; right:18px; z-index:20; display:grid; gap:8px; max-width:min(380px,calc(100% - 36px)) }
+.toast { padding:12px 16px; border-radius:10px; background:var(--ink); color:#fff }
+.toast.error { background:#9e3428 }
+.form-message.error { color:#8b2519; background:#fdecea }
+.chips { display:flex; flex-wrap:wrap; gap:8px; align-items:center }
+.chips:empty { display:none }
+.chip { display:inline-flex; align-items:center; gap:6px; background:var(--soft); color:var(--ink); border-radius:20px; padding:5px 8px 5px 12px; font-size:.93rem; font-weight:600 }
+.chip button { display:grid; place-items:center; padding:2px; border:0; border-radius:50%; background:transparent; color:var(--muted) }
+.chip button:hover { color:var(--ink) }
+
+/* Tarif detayı */
+.facts { display:flex; flex-wrap:wrap; gap:12px 40px; margin:22px 0 20px; padding:18px 0; border-block:1px solid var(--line) }
+.facts div { display:grid }
+.facts dt { font-size:.88rem; color:var(--muted) }
+.facts dd { margin:0; font-size:1.45rem; font-weight:750; font-variant-numeric:tabular-nums }
+.detail-aside { position:sticky; top:92px }
+.step-list { list-style:none; margin:0; padding:0; display:grid; gap:18px; counter-reset:step }
+.step-list li { counter-increment:step; display:grid; grid-template-columns:34px minmax(0,1fr); line-height:1.6 }
+.step-list li::before { content:counter(step); font-weight:800; font-size:1.05rem; color:var(--accent-ink); font-variant-numeric:tabular-nums }
+.list-clean { margin:0; padding:0; list-style:none; display:grid }
+.list-row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 0; border-bottom:1px solid var(--line) }
+.list-row:last-child { border-bottom:0 }
+.list-row strong { font-weight:600 }
+
+.stat-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 20px }
+.stat { padding:12px 0; border-top:1px solid var(--line); display:grid }
+.stat span { font-size:.88rem; color:var(--muted) }
+.stat strong { font-size:1.5rem; font-weight:750; letter-spacing:-.01em; font-variant-numeric:tabular-nums }
+.progress { height:10px; border-radius:5px; background:var(--soft); overflow:hidden }
+.progress span { display:block; height:100%; background:var(--accent) }
+.chat-log { display:grid; gap:10px; min-height:100px; align-content:start }
+.bubble { padding:12px 16px; background:var(--soft); border-radius:14px; max-width:85% }
+.bubble.user { justify-self:end; background:#ffe2b3 }
+.pagination { display:flex; align-items:center; justify-content:center; gap:14px; margin-top:24px; font-variant-numeric:tabular-nums }
+.footer-inner { max-width:1176px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap }
+.footer-inner .text-link { color:var(--muted); font-weight:600 }
+.edit-dialog { width:min(480px,calc(100% - 32px)); border:1px solid var(--line); border-radius:14px; padding:24px; color:var(--ink); background:#fff }
+.edit-dialog::backdrop { background:rgba(31,27,22,.45) }
+.done { text-decoration:line-through; color:var(--muted) }
+.meal-row { flex-wrap:wrap }

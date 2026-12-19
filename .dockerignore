@@ -1,0 +1,20 @@
+# Gizli bilgiler imaja asla girmez
+**/.env
+**/.env.*
+!**/.env.example
+
+**/node_modules
+**/__pycache__
+**/.ipynb_checkpoints
+.git
+
+# Backend imajında gerekmeyenler (data-analyst'ten yalnızca seçili veri dosyaları kopyalanır)
+backend/tests
+backend/postman
+backend1
+backend2
+business-analyst-ui-ux
+frontend
+data-analyst/docs
+data-analyst/notebooks
+data-analyst/presentation

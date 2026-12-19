@@ -1,0 +1,66 @@
+# LezzetAI: MySQL + backend API + frontend (Nginx) tek komutla.
+#   1) .env.example dosyasını .env olarak kopyalayıp şifreleri doldurun
+#   2) docker compose up -d --build
+#   3) http://localhost:8080 (HTTP_PORT ile değiştirilebilir)
+name: lezzetai
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?.env dosyasinda MYSQL_ROOT_PASSWORD gerekli}
+      MYSQL_DATABASE: ${DB_NAME:-recipe_app_db}
+      MYSQL_USER: ${DB_USER:-yemek}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?.env dosyasinda DB_PASSWORD gerekli}
+    volumes:
+      - db-data:/var/lib/mysql
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      # TCP ile kontrol: ilk kurulumdaki geçici sunucu ağa kapalı olduğundan erken "hazır" denmez
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_ROOT_PASSWORD mysqladmin ping -h 127.0.0.1 -u root --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USER: ${DB_USER:-yemek}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME:-recipe_app_db}
+      JWT_SECRET: ${JWT_SECRET:?.env dosyasinda en az 32 karakterlik JWT_SECRET gerekli}
+      JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-1d}
+      CORS_ORIGIN: ${PUBLIC_URL:-http://localhost:8080}
+      # Backend yalnızca Nginx'in arkasında (dışarı port açılmaz): istemci IP'si Nginx'in eklediği başlıktan okunur
+      TRUST_PROXY: 1
+    # Saldırgan koda sızsa bile dosya sistemine yazamaz, yetki yükseltemez
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+
+volumes:
+  db-data:

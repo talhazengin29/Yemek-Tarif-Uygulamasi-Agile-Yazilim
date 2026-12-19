@@ -1,54 +1,83 @@
-# 🍲 Yapay Zeka Destekli Akıllı Yemek Uygulaması — Veri Hattı, Veritabanı, Kalori & AI Öneri Sistemi (1–8. Hafta Nihai Teslim)
+# LezzetAI — proje çalışma alanı
 
-Bu depo (repository), projenin 8 haftalık Agile/Scrum süreci boyunca **Data Analyst 1 & Data Analyst 2** kapsamında üretilen tüm veritabanı şemalarını, temizlenmiş ve kalori/etiket eklenmiş nihai veri arşivlerini, Jupyter analiz notebook'larını, AI öneri motorunu ve teknik dokümantasyonları içerir.
+Bu klasör, mevcut proje dosyalarını koruyarak yeni bir başlangıç için kuruldu. Önceki klasörün geri alınabilir yedeği `C:\Users\Sude Bal\Documents\Codex\_backups\ai-yemek-uygulamasi-before-reset-2026-12-17` konumunda.
 
----
+## Birleşik proje yapısı
 
-## 📊 Nihai Proje Metrikleri
-* **Toplam Temiz Tarif:** `3.320` adet (`0` NaN, `0` tekrarlı tarif adı)
-* **Standart Tekil Malzeme:** `1.223` adet (`2.666` farklı/hatalı yazım 53 kuralla düzeltildi, 8 ana kategori)
-* **Kalori & Makro Motoru:** `178` temel malzeme (USDA & TürKomp) ile **%94.0** doğrudan kapsama, medyan **359 kcal/porsiyon**
-* **Beslenme & Alerjen Etiketleri:** `1.935` vejetaryen, `762` etli, `590` vegan, `33` pesketaryen · `8` alerjen grubu (`1.353` glutensiz tarif)
-* **Veritabanı Mimarisi:** **8 tablo + 1 VIEW** (`recipes`, `ingredients`, `ingredient_nutrition`, `recipe_ingredients`, `users`, `user_favorites`, `user_preferences`, `meal_records`, `v_daily_calorie_summary`)
-* **Otomatik Doğrulama:** `scripts/test_recommender.py` (**9/9 PASS**) + 2 çalıştırılmış Jupyter Notebook
+- `backend/`: Çalıştırılabilir birleşik Node.js API. Backend 1’in API’si temel alınmış, Backend 2’nin öğün geçmişi güncelleme özelliği bu API’ye uyarlanmıştır. Favori ve hata işleme modüllerinde ana backend’in mevcut, uyumlu uygulamaları korunur.
+- `frontend/`: HTML, CSS ve JavaScript ile hazırlanan, birleşik API’ye bağlanan kullanıcı arayüzü. Kurulum ve ekran bağlantıları için `frontend/README.md` dosyasına bakın.
+- `data-analyst/`: Veri hazırlama, tarif etiketleri, besin verileri ve analiz teslimleri.
+- `business-analyst-ui-ux/`: Kullanıcı hikâyeleri, kabul kriterleri ve ekran taslakları.
+- `backend1/` ve `backend2/`: Takım arkadaşlarının özgün teslimleri ve kaynak dokümanları; birleşik `backend/` kopyasının yerine kullanılmaz.
 
----
+## Kaynaklar
 
-## 📁 Nihai Klasör Yapısı (8 Hafta Tamamlandı)
+- `backend1/`: `agile-yemek-backend-main.zip` içindeki Backend 1 teslimi; kaynak klasör yapısı korunmuştur.
+- `backend2/`: `feature/backend2` dalındaki Backend 2 katkı dosyaları ve ilgili şema/dokümanlar.
+- `data-analyst/`: `yemek-tarifi-projesi.zip` içindeki veri analizi teslimi.
+- `business-analyst-ui-ux/`: `proje-teslim.zip` içindeki BA ve UI/UX dokümanları ile SVG taslakları.
 
-```text
-yemek-tarifi-projesi/
-├── database/                   # create_tables.sql, user_preferences.sql, meal_records.sql, er_diagram.png
-├── ai-data/                    # processed_recipes.csv, data_preprocessing.py
-├── data/
-│   ├── raw/                    # recipes-raw.csv
-│   ├── processed/              # recipes-cleaned.csv, calorie-data.csv
-│   ├── final/                  # recipes-final.csv, ingredients-final.csv, calories-final.csv
-│   ├── final-dataset/          # DA1 8. hafta nihai veri arşivi (6 dosya)
-│   ├── final-data-archive/     # DA2 8. hafta nihai analiz & test arşivi (5 dosya)
-│   └── *.csv / *.xlsx / *.json # nutrition_reference.csv, recipe-tags.csv, allergen-tags.csv, allergen-list.csv,
-│                               # difficulty-levels.csv, recommendation-tags.csv, final-recommendation-dataset.csv,
-│                               # sample-recipes.csv, sample-ingredients.csv, calorie-validation-cases.csv,
-│                               # recommendation-test-cases.csv, recommendation-errors.csv, *.xlsx, recipes_with_calories.json
-├── notebooks/                  # initial-recommendation-analysis.ipynb, calorie-analysis.ipynb (çıktılarıyla doğrulandı)
-├── scripts/                    # check_data.py, clean_data.py, labeling.py, nutrition.py, add_calories.py,
-│                               # recommender.py (v2), test_recommender.py (9/9 PASS), import_to_mysql.py
-├── docs/                       # 1–8. hafta tüm Data Analyst 1 & 2, veritabanı, kalori ve AI dokümanları (36+ dosya)
-├── schema.sql                  # Ana MySQL şeması
-├── standardize_db.sql          # Canlı MySQL malzeme standartlaştırma sorgusu
-├── add_calories_db.sql         # Canlı MySQL kalori sütunları ekleme sorgusu
-├── er_diagram.png              # DBeaver ER diyagramı
-├── CONTEXT.md                  # AI asistan proje hafıza dosyası
-└── README.md                   # Proje ana kılavuzu
-```
+## Veri bağlantısı
 
----
+Birleşik API’nin `backend/` klasöründe `npm run db:import-project` komutu, `data-analyst/` içindeki tarif, malzeme ve besin dosyalarını API veritabanına aktarmak için hazırdır. Kurulum adımları `backend/README.md` dosyasındadır. Önce `.env` dosyası ve MySQL veritabanı ayarlanmalıdır. Veriyi yeniden yükleme işlemi mevcut tarif kayıtlarına zarar verebileceğinden ayrıca `--replace` gerektirir.
 
-## 🚀 Hızlı Çalıştırma
-```bash
-# 1. Kalori ve besin değerlerini hesapla
-python scripts/add_calories.py
+Veri analizi teslimi için tek kaynak `data-analyst/` klasörüdür. Ayrı duran `yemek-tarifi-projesi/` kopyası 2026-12-19'da buraya birleştirilip kaldırıldı. Data Analyst yeni bir sürüm teslim ettiğinde içerik doğrudan `data-analyst/` üzerine kopyalanmalı, ardından backend'de `npm run db:import-project` yeniden çalıştırılmalıdır. `data-analyst/scripts/import_to_mysql.py` artık bağlantı bilgilerini koddan değil `.env` dosyasından okur (`data-analyst/.env.example` dosyasını `.env` olarak kopyalayın). Malzeme adlarındaki Türkçe karakter düzeltmeleri (`zeytinyagi` → `zeytinyağı` vb.) hem bu betikte hem de backend'in `npm run db:import-project` aktarımında (`backend/scripts/lib/recipeImporter.js`) aynı şekilde uygulanır.
 
-# 2. Öneri motoru otomatik testlerini çalıştır (9/9 PASS)
-python scripts/test_recommender.py
-```
+## Öğün geçmişi
+
+`GET/POST/DELETE /api/meals` uçlarına ek olarak giriş yapmış kullanıcı kendi öğün kaydını `PATCH /api/meals/:id` ile güncelleyebilir. Gövde alanları `mealType` (`kahvalti`, `ogle`, `aksam`, `ara_ogun`) ve/veya `portion` (0.1–10) şeklindedir. Porsiyon değişince kayıtlı kalori ve makrolar aynı oranla güncellenir.
+
+## Frontend
+
+Backend ve veritabanını hazırladıktan sonra `frontend/` içinde `python -m http.server 5173` çalıştırın ya da VS Code Live Server ile açın (5500). Tarayıcıda `http://localhost:5173` adresini açın. API adresi `frontend/js/config.js` içinde ortama göre seçilir: 5500/5173 portlarında `http://<makine>:3000/api`, canlıda ve Docker'da sitenin kendi adresindeki `/api`.
+
+## Docker ile çalıştırma / canlıya alma
+
+MySQL 8.4, backend API ve frontend (Nginx) `docker-compose.yml` ile tek komutla kalkar. Nginx statik sayfaları sunar ve `/api` isteklerini backend'e iletir; böylece tarayıcı tek adres görür, CORS ayarı gerekmez.
+
+1. `.env.example` dosyasını `.env` olarak kopyalayın ve şifreleri/`JWT_SECRET`'ı rastgele değerlerle doldurun (eksik değerde compose başlamadan hata verir).
+2. `docker compose up -d --build`
+3. `http://localhost:8080` adresini açın. `docker compose ps` üç servisi de `healthy` göstermelidir.
+
+Backend konteyneri her açılışta tabloları kurar (var olanlara dokunmaz) ve veritabanı boşsa `data-analyst/` verisini aktarır; dolu veritabanında aktarımı atlar. Veriler `lezzetai_db-data` biriminde kalıcıdır. `docker compose down` veriyi korur, `docker compose down -v` siler.
+
+Canlı sunucuda aynı adımlar uygulanır; ek olarak `.env` içinde `PUBLIC_URL` sitenin gerçek adresi yapılmalı ve sunucunun önüne HTTPS sağlayan bir katman (Caddy, Nginx + Let's Encrypt ya da barındırma platformunun TLS'i) konmalıdır. Kayıtlar için `docker compose logs -f backend`.
+
+## Ücretsiz yayın (Vercel + Render + TiDB Cloud)
+
+Kart gerektirmeyen ücretsiz planlarla üç parça ayrı yerlerde çalışır:
+
+| Parça | Nerede | Not |
+|---|---|---|
+| Frontend | Vercel | Statik dosyalar; `/api` istekleri `frontend/vercel.json` ile Render'a yönlendirilir (tarayıcı tek adres görür, CORS/CSP değişmez) |
+| Backend | Render (free, Docker) | `render.yaml`; 15 dk istek gelmezse uyur, ilk istekte ~1 dk'da açılır |
+| Veritabanı | TiDB Cloud Starter | MySQL uyumlu, 5 GB; yalnızca TLS ile bağlanılır (`DB_SSL=true`) |
+
+Ön koşul: bu klasör bir GitHub reposunun **kökü** olmalı (`render.yaml` repo kökünde durmalı). `.env` dosyaları `.gitignore` ile dışarıda kalır.
+
+**1. Veritabanı (TiDB Cloud)**
+1. tidbcloud.com'da hesap açın, **Starter** küme oluşturun; bölge olarak **AWS Frankfurt (eu-central-1)** seçin (Render ile aynı bölge).
+2. Kümenin SQL Editor'ünde: `CREATE DATABASE recipe_app_db;`
+3. **Connect** penceresinde şifre üretin; *host*, *user* (`xxxx.root` biçiminde) ve *password* değerlerini bir kenara not edin. Port 4000'dir.
+
+**2. Backend (Render)**
+1. render.com > **New + > Blueprint** > GitHub reposunu seçin. `render.yaml` okunur.
+2. İstenen `DB_HOST`, `DB_USER`, `DB_PASSWORD` alanlarına TiDB değerlerini girin, **Apply**. `JWT_SECRET`'ı Render kendisi üretir.
+3. İlk açılışta tablolar kurulur ve 3.320 tarif aktarılır (birkaç dakika). Loglarda `✓` satırlarını görün; sonra `https://lezzetai-api.onrender.com/api/health` `ok` dönmelidir.
+4. Servis adresi farklıysa (ad alınmışsa Render ek getirir) `frontend/vercel.json` içindeki `destination` adresini onunla değiştirip push edin.
+
+**3. Frontend (Vercel)**
+1. vercel.com > **Add New > Project** > aynı repo. **Root Directory: `frontend`**, Framework Preset: **Other**, build komutu yok.
+2. Deploy bitince `https://<proje>.vercel.app` açılır.
+3. (İsteğe bağlı) Render'da `CORS_ORIGIN` ortam değişkenine bu adresi yazın.
+
+Sonrasında her `git push` iki servisi de otomatik yeniden yayınlar. Uyku nedeniyle sunumdan birkaç dakika önce siteyi bir kez açın; ilk istek zaman aşımına düşerse sayfayı yenileyin.
+
+## Güvenlik notları
+
+- `JWT_SECRET` rastgele olmalıdır; backend `.env.example` içindeki örnek değerlerle (`buraya…`) başlamayı reddeder. Anahtar sızarsa değiştirin: tüm oturumlar düşer, kullanıcılar yeniden giriş yapar.
+- `TRUST_PROXY` yalnızca backend bir ters proxy (Nginx) arkasındayken `1` yapılır; Docker kurulumunda `1`, Render'da `true` (istek Vercel + Render proxy'lerinden geçtiği için). Render'da bilinen sınır: `onrender.com` adresine doğrudan istek atan biri bu başlıkla giriş deneme sınırını aşabilir; okul projesi için kabul edilebilir, gerçek üründe backend yalnızca proxy'den erişilebilir yapılmalıdır. Backend doğrudan internete açıksa boş bırakın, aksi halde giriş deneme sınırı sahte `X-Forwarded-For` başlığıyla aşılabilir.
+- İstek sınırları: giriş/kayıt 15 dakikada IP başına 20, tüm API dakikada IP başına 300 (`API_RATE_LIMIT`).
+- Nginx sıkı bir Content-Security-Policy gönderir: yalnızca sitenin kendi script/stil dosyaları çalışır. Frontend'e harici script, font veya inline `<script>`/`style="..."` eklenirse `frontend/nginx.conf` ve `frontend/vercel.json` içindeki politika da güncellenmelidir.
+- Canlıda HTTPS zorunludur; HSTS başlığı TLS'i sonlandıran katmanda (Caddy/Nginx/platform) açılmalıdır.
+- Yerel geliştirmede MySQL yalnızca `127.0.0.1` üzerinden dinlemelidir (XAMPP `my.ini` → `bind-address=127.0.0.1`).

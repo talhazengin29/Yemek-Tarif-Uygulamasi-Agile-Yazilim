@@ -1,0 +1,35 @@
+# Render Blueprint: backend API'yi ücretsiz planda Docker ile çalıştırır.
+# Render panelinde: New + > Blueprint > bu repoyu seç. "sync: false" olan değerleri o ekranda girersin
+# (TiDB Cloud'un Connect penceresinden). Gizli değerler bu dosyaya YAZILMAZ.
+# Adım adım rehber: README.md > "Ücretsiz yayın (Vercel + Render + TiDB Cloud)"
+services:
+  - type: web
+    name: lezzetai-api
+    runtime: docker
+    plan: free
+    region: frankfurt # TiDB kümesiyle aynı bölge: veri aktarımı ve sorgular hızlı olur
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .   # imaj data-analyst/ verisini de kopyalar, bağlam proje kökü olmalı
+    healthCheckPath: /api/health
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        value: recipe_app_db
+      - key: DB_SSL
+        value: "true"
+      - key: DB_CONNECTION_LIMIT
+        value: "5"
+      - key: JWT_SECRET
+        generateValue: true # Render rastgele 256 bitlik anahtar üretir; kimse görmeden saklanır
+      - key: JWT_EXPIRES_IN
+        value: 1d
+      # İstekler Vercel ve Render'ın proxy'lerinden geçer; gerçek kullanıcı IP'si X-Forwarded-For'un başındadır
+      - key: TRUST_PROXY
+        value: "true"

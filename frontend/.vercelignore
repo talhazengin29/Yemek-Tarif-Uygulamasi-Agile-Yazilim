@@ -1,0 +1,5 @@
+# Vercel yalnızca statik dosyaları yayınlar; Docker/Nginx dosyaları ve iç belgeler siteye çıkmasın
+Dockerfile
+nginx.conf
+docs/
+README.md

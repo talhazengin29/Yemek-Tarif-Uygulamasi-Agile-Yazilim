@@ -1,0 +1,24 @@
+.field { display:grid; gap:6px; font-weight:600; color:var(--ink) }
+.field small { font-weight:400; color:var(--muted) }
+input,select,textarea { width:100%; min-width:0; border:1px solid #d6cdbf; border-radius:10px; padding:11px 13px; background:#fff; color:var(--ink); min-height:46px; font-size:1rem }
+input:hover,select:hover,textarea:hover { border-color:#bdb3a4 }
+input::placeholder,textarea::placeholder { color:#8a8174; opacity:1 }
+textarea { min-height:90px; resize:vertical }
+input[type=checkbox] { flex:none; width:19px; height:19px; min-height:0; accent-color:var(--accent-ink) }
+.form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+.form-stack { display:grid; gap:16px }
+.field-error { color:#9b2d21; font-size:.88rem; font-weight:500 }
+.field-error:empty,.form-message:empty { display:none }
+.form-message { padding:10px 13px; border-radius:10px }
+.inline-form { display:flex; align-items:stretch; gap:10px }
+.inline-form .field,.inline-form input { flex:1 }
+.check-label { display:flex; gap:9px; align-items:center; font-weight:500 }
+fieldset { border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px 16px; margin:0 }
+legend { font-weight:600; padding:0 6px }
+.form-panel { max-width:440px; margin:0 auto }
+.toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:end }
+.toolbar .field { flex:1; min-width:140px }
+.pw-toggle { justify-self:end; margin-top:-8px; padding:4px 0; border:0; background:none; color:var(--accent-ink); font-weight:600; font-size:.92rem }
+.pw-toggle:hover { text-decoration:underline; text-underline-offset:3px }
+.sort-field { display:flex; align-items:center; gap:10px; font-weight:600; justify-content:space-between; flex-wrap:wrap }
+.sort-field select { width:auto; min-height:40px; padding:6px 10px }

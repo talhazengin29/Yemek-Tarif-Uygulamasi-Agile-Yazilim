@@ -1,0 +1,22 @@
+# Gizli bilgiler: .env dosyaları asla repoya yüklenmez, yalnızca .env.example paylaşılır
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+npm-debug.log*
+coverage/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
