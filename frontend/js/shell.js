@@ -4,6 +4,7 @@ import { href } from './navigation.js';
 import { session } from './api-service.js';
 
 export function shell(page) {
+  document.title = document.title.replace('LezzetAI', 'Kıvam');
   const host = document.getElementById('shell');
   const nav = [
     ['recipes','Tarifler','book'], ['recommendations','Öneriler','search'],
@@ -24,8 +25,8 @@ export function shell(page) {
   updateAccount(); window.addEventListener('sessionchange', updateAccount);
   host.replaceChildren(
     h('header', { class: 'site-header' }, h('div', { class: 'header-inner' },
-      h('a', { class: 'brand', href: href('home'), 'aria-label': 'LezzetAI ana sayfa' },
-        h('span', { class: 'brand-mark' }, icon('logo', 26)), h('span', {}, 'LezzetAI')),
+      h('a', { class: 'brand', href: href('home'), 'aria-label': 'Kıvam ana sayfa' },
+        h('img', { class: 'brand-logo', src: new URL('../assets/kivam-logo.svg', import.meta.url).href, alt: 'Kıvam' })),
       h('nav', { class: 'desktop-nav', 'aria-label': 'Ana menü' }, nav.map(item => navLink(item))), account)),
     h('nav', { class: 'mobile-dock', 'aria-label': 'Mobil menü' }, dock.map(item => navLink(item, true))),
     h('div', { id: 'notifications', 'aria-live': 'polite' })

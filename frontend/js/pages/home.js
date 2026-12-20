@@ -6,7 +6,7 @@ import { favoriteSet, cardGrid } from '../recipe-card.js';
 import { errorState } from '../error-handler.js';
 
 export function render(root) {
-  const art = new URL('../../assets/sofra-bowl.svg', import.meta.url).href;
+  const art = new URL('../../assets/gunun-makarnasi.jpg', import.meta.url).href;
   const ingredients = ingredientInput();
   const find = button('Tarifleri bul', () => {
     ingredients.commit();
@@ -18,8 +18,8 @@ export function render(root) {
       h('h1', {}, 'Evde ne var?'),
       h('p', {}, 'Elindeki malzemeleri yaz; en çok malzemesi eşleşen tarifler önce gelsin.'),
       ingredients.element,
-      h('div', { class: 'hero-actions' }, find, link('recipes', 'ya da tüm tariflere göz at', 'text-link'))),
-    h('div', { class: 'hero-art' }, h('img', { src: art, alt: '', width: 620, height: 440 }))));
+      h('div', { class: 'hero-actions' }, find, link('recipes', 'Tüm tarifleri gör', 'text-link'))),
+    h('div', { class: 'hero-art' }, h('img', { src: art, alt: 'Soslu makarna ve taze sebzeler', width: 1400, height: 872 }))));
   const allLink = link('recipes', 'Tümünü gör', 'text-link');
   const cards = h('div', {}, loading());
   const featured = h('section', { class: 'section' },

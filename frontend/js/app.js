@@ -21,7 +21,7 @@ const modules = {
   market: () => import('./pages/market.js')
 };
 document.body.append(h('footer', {}, h('div', { class: 'footer-inner' },
-  h('span', {}, 'LezzetAI'),
+  h('span', {}, 'Kıvam'),
   h('nav', { class: 'actions', 'aria-label': 'Mutfak araçları' },
     link('assistant','Mutfak yardımcısı','text-link'), link('market','Market listesi','text-link'),
     link('tracker','Kalori takibi','text-link'), link('profile','Profil','text-link')))));

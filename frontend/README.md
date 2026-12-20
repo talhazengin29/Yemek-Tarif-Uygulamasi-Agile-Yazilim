@@ -25,3 +25,9 @@ Tarifler, öneriler, profil, favoriler, kayıt, giriş ve öğünler mevcut API'
 
 Canlı yayın, gerçek kullanıcı geri bildirimi ve tarayıcı/cihaz kontrolleri ayrıca yapılmalıdır; bunların yapılmış olduğu iddia edilmez.
 
+
+## Kıvam teması
+
+Marka görünümü `css/kivam-theme.css` dosyasındadır ve `css/main.css` içinde en son yüklenir: renkler, başlık stili ve ana sayfa bandı buradan değişir, sayfa düzeni diğer CSS dosyalarında kalır. Logo `assets/kivam-logo.svg`, sekme simgesi `assets/kivam-simge.svg`.
+
+Ana sayfa fotoğrafı (`assets/gunun-makarnasi.jpg`) [Unsplash](https://images.unsplash.com/photo-1551183053-bf91a1d81141) kaynaklıdır (Unsplash lisansı).
