@@ -1,0 +1,4 @@
+# Yalnızca geliştirmede kullanılan görsel çekme betikleri ve önbellekleri siteye çıkmasın
+scripts/
+data/image-cache.json
+data/wikimedia-cache.json

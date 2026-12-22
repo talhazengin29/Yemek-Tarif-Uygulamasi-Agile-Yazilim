@@ -39,7 +39,8 @@ Backend ve veritabanını hazırladıktan sonra `frontend/` içinde `python -m h
 - Çalıştırmak için `frontend-ai/` içinde `python -m http.server 5174` komutunu verin, ardından `http://localhost:5174` adresini açın. İnternet bağlantısı gerekir: React, Babel ve fontlar CDN'den, görseller Unsplash ve Wikimedia'dan gelir.
 - Tarifler `data/recipes.json` dosyasından okunur. Giriş ekranı backend'e istek atmaz, yalnızca arayüzü gösterir. AI şef yanıtları `js/data.js` içindeki kurallarla üretilir. Favoriler, market listesi, haftalık plan ve notlar tarayıcının localStorage'ında saklanır.
 - Backend'e bağlamak için hazır şablon `js/data.js` içindeki `API_CONFIG` nesnesidir; henüz kullanılmıyor.
-- Docker, Vercel ve Render kurulumlarına dahil değildir. Ana arayüzün sıkı CSP kuralları CDN script'lerine ve dış görsellere izin vermediği için bu arayüz o sunucularda olduğu gibi çalışmaz.
+- Vercel'de yayınlamak için projenin **Root Directory** ayarı `frontend-ai` yapılır (Framework Preset: Other, build komutu yok). Güvenlik başlıkları `frontend-ai/vercel.json` dosyasındadır. CSP, unpkg'den gelen React/Babel'e, Babel'in sayfaya eklediği satır içi script'lere, Google Fonts'a ve Unsplash/Wikimedia/Pexels görsellerine izin verir. React ve Babel sürümleri `index.html` içinde sabitlenmiştir. `scripts/` klasörü ve görsel önbellekleri `.vercelignore` ile siteye çıkmaz.
+- Docker kurulumuna dahil değildir. `docker compose` hâlâ `frontend/` (Kıvam) arayüzünü sunar.
 - `scripts/fetch-images.js` görselleri Pexels'tan çeker ve `PEXELS_API_KEY` ortam değişkeni ister. Anahtarı koda yazmayın.
 
 ## Docker ile çalıştırma / canlıya alma
