@@ -6,6 +6,7 @@ Bu klasör, mevcut proje dosyalarını koruyarak yeni bir başlangıç için kur
 
 - `backend/`: Çalıştırılabilir birleşik Node.js API. Backend 1’in API’si temel alınmış, Backend 2’nin öğün geçmişi güncelleme özelliği bu API’ye uyarlanmıştır. Favori ve hata işleme modüllerinde ana backend’in mevcut, uyumlu uygulamaları korunur.
 - `frontend/`: HTML, CSS ve JavaScript ile hazırlanan, birleşik API’ye bağlanan kullanıcı arayüzü. Kurulum ve ekran bağlantıları için `frontend/README.md` dosyasına bakın.
+- `frontend-ai/`: "Harmanla" adlı, React ile hazırlanmış alternatif arayüz prototipi (AI şef sohbeti, haftalık plan, market listesi). Şimdilik backend'e bağlı değildir. Ayrıntılar aşağıdaki "Alternatif arayüz (frontend-ai)" bölümünde.
 - `data-analyst/`: Veri hazırlama, tarif etiketleri, besin verileri ve analiz teslimleri.
 - `business-analyst-ui-ux/`: Kullanıcı hikâyeleri, kabul kriterleri ve ekran taslakları.
 - `backend1/` ve `backend2/`: Takım arkadaşlarının özgün teslimleri ve kaynak dokümanları; birleşik `backend/` kopyasının yerine kullanılmaz.
@@ -30,6 +31,16 @@ Veri analizi teslimi için tek kaynak `data-analyst/` klasörüdür. Ayrı duran
 ## Frontend
 
 Backend ve veritabanını hazırladıktan sonra `frontend/` içinde `python -m http.server 5173` çalıştırın ya da VS Code Live Server ile açın (5500). Tarayıcıda `http://localhost:5173` adresini açın. API adresi `frontend/js/config.js` içinde ortama göre seçilir: 5500/5173 portlarında `http://<makine>:3000/api`, canlıda ve Docker'da sitenin kendi adresindeki `/api`.
+
+## Alternatif arayüz (frontend-ai)
+
+`frontend-ai/`, ana arayüzden bağımsız bir prototiptir. React 18 ve Babel tarayıcıda yüklenir, derleme adımı yoktur.
+
+- Çalıştırmak için `frontend-ai/` içinde `python -m http.server 5174` komutunu verin, ardından `http://localhost:5174` adresini açın. İnternet bağlantısı gerekir: React, Babel ve fontlar CDN'den, görseller Unsplash ve Wikimedia'dan gelir.
+- Tarifler `data/recipes.json` dosyasından okunur. Giriş ekranı backend'e istek atmaz, yalnızca arayüzü gösterir. AI şef yanıtları `js/data.js` içindeki kurallarla üretilir. Favoriler, market listesi, haftalık plan ve notlar tarayıcının localStorage'ında saklanır.
+- Backend'e bağlamak için hazır şablon `js/data.js` içindeki `API_CONFIG` nesnesidir; henüz kullanılmıyor.
+- Docker, Vercel ve Render kurulumlarına dahil değildir. Ana arayüzün sıkı CSP kuralları CDN script'lerine ve dış görsellere izin vermediği için bu arayüz o sunucularda olduğu gibi çalışmaz.
+- `scripts/fetch-images.js` görselleri Pexels'tan çeker ve `PEXELS_API_KEY` ortam değişkeni ister. Anahtarı koda yazmayın.
 
 ## Docker ile çalıştırma / canlıya alma
 
