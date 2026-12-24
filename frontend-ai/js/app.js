@@ -792,6 +792,9 @@ function App() {
         <button className={`mobile-nav-btn ${activePage === 'shopping' ? 'active' : ''}`} onClick={() => setActivePage('shopping')}>
           <span>✓</span><span>Liste</span>
         </button>
+        <button className={`mobile-nav-btn ${activePage === 'favorites' ? 'active' : ''}`} onClick={() => setActivePage('favorites')}>
+          <span>♡</span><span>Favori</span>
+        </button>
       </nav>
 
       {toast && <div className="toast">✨ {toast}</div>}
