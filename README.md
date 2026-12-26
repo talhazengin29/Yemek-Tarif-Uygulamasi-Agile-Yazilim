@@ -22,7 +22,9 @@ Bu klasör, mevcut proje dosyalarını koruyarak yeni bir başlangıç için kur
 
 Birleşik API’nin `backend/` klasöründe `npm run db:import-project` komutu, `data-analyst/` içindeki tarif, malzeme ve besin dosyalarını API veritabanına aktarmak için hazırdır. Kurulum adımları `backend/README.md` dosyasındadır. Önce `.env` dosyası ve MySQL veritabanı ayarlanmalıdır. Veriyi yeniden yükleme işlemi mevcut tarif kayıtlarına zarar verebileceğinden ayrıca `--replace` gerektirir.
 
-Veri analizi teslimi için tek kaynak `data-analyst/` klasörüdür. Ayrı duran `yemek-tarifi-projesi/` kopyası 2026-12-19'da buraya birleştirilip kaldırıldı. Data Analyst yeni bir sürüm teslim ettiğinde içerik doğrudan `data-analyst/` üzerine kopyalanmalı, ardından backend'de `npm run db:import-project` yeniden çalıştırılmalıdır. `data-analyst/scripts/import_to_mysql.py` artık bağlantı bilgilerini koddan değil `.env` dosyasından okur (`data-analyst/.env.example` dosyasını `.env` olarak kopyalayın). Malzeme adlarındaki Türkçe karakter düzeltmeleri (`zeytinyagi` → `zeytinyağı` vb.) hem bu betikte hem de backend'in `npm run db:import-project` aktarımında (`backend/scripts/lib/recipeImporter.js`) aynı şekilde uygulanır.
+Veri analizi teslimi için tek kaynak `data-analyst/` klasörüdür. Ayrı duran `yemek-tarifi-projesi/` kopyası 2026-12-19'da buraya birleştirilip kaldırıldı. 2026-12-26'da `yemek-tarifi-projesi.zip` teslimindeki güncellemeler de buraya alındı: 30 klasik tarif eklendi (toplam 3.350 tarif), malzeme ve alerjen sayıları güncellendi, `database/add_classic_recipes.sql`, `docs/data-analyst-kapsamli-rapor.md` ve `presentation/` altındaki rapor, sunum ve grafikler eklendi. Data Analyst yeni bir sürüm teslim ettiğinde içerik doğrudan `data-analyst/` üzerine kopyalanmalı, ardından backend'de `npm run db:import-project` yeniden çalıştırılmalı ve Harmanla için `node frontend-ai/scripts/sync-recipes.js` komutu verilmelidir.
+
+Dolu bir veritabanına yeni tarifleri eklemek için `database/add_classic_recipes.sql` kullanılmamalıdır. Bu dosya backend'in `allergens`, `diet_type` ve `meal_type` sütunlarını doldurmaz. Alerjeni boş kalan tarif "alerjen içermez" sayılır ve alerjisi olan kullanıcıya önerilebilir. Doğru yol backend'deki `npm run db:import-project -- --replace` komutudur. Bu komut tüm tarifleri etiketleriyle yeniden yükler, ancak favorileri siler ve öğün kayıtlarının tarif bağlantısını koparır. Docker ve Render açılışındaki otomatik aktarım dolu veritabanını atladığı için yeni tarifler mevcut veritabanına kendiliğinden geçmez. `data-analyst/scripts/import_to_mysql.py` artık bağlantı bilgilerini koddan değil `.env` dosyasından okur (`data-analyst/.env.example` dosyasını `.env` olarak kopyalayın). Malzeme adlarındaki Türkçe karakter düzeltmeleri (`zeytinyagi` → `zeytinyağı` vb.) hem bu betikte hem de backend'in `npm run db:import-project` aktarımında (`backend/scripts/lib/recipeImporter.js`) aynı şekilde uygulanır.
 
 ## Öğün geçmişi
 
@@ -37,7 +39,7 @@ Backend ve veritabanını hazırladıktan sonra `frontend/` içinde `python -m h
 `frontend-ai/`, ana arayüzden bağımsız bir prototiptir. React 18 ve Babel tarayıcıda yüklenir, derleme adımı yoktur.
 
 - Çalıştırmak için `frontend-ai/` içinde `python -m http.server 5174` komutunu verin, ardından `http://localhost:5174` adresini açın. İnternet bağlantısı gerekir: React, Babel ve fontlar CDN'den, görseller Unsplash ve Wikimedia'dan gelir.
-- Tarifler `data/recipes.json` dosyasından okunur. Giriş ekranı backend'e istek atmaz, yalnızca arayüzü gösterir. AI şef yanıtları `js/data.js` içindeki kurallarla üretilir. Favoriler, market listesi, haftalık plan ve notlar tarayıcının localStorage'ında saklanır.
+- Tarifler `data/recipes.json` dosyasından okunur (3.350 tarif). Data Analyst verisine yeni tarif eklendiğinde proje kökünde `node frontend-ai/scripts/sync-recipes.js` komutunu çalıştırın. Betik yalnızca yeni tarifleri sona ekler. Mevcut kayıtlar ve id'ler değişmez, böylece kullanıcıların favorileri ve planları bozulmaz. Giriş ekranı backend'e istek atmaz, yalnızca arayüzü gösterir. AI şef yanıtları `js/data.js` içindeki kurallarla üretilir. Favoriler, market listesi, haftalık plan ve notlar tarayıcının localStorage'ında saklanır.
 - Backend'e bağlamak için hazır şablon `js/data.js` içindeki `API_CONFIG` nesnesidir; henüz kullanılmıyor.
 - Vercel'de yayınlamak için projenin **Root Directory** ayarı `frontend-ai` yapılır (Framework Preset: Other, build komutu yok). Güvenlik başlıkları `frontend-ai/vercel.json` dosyasındadır. CSP, unpkg'den gelen React/Babel'e, Babel'in sayfaya eklediği satır içi script'lere, Google Fonts'a ve Unsplash/Wikimedia/Pexels görsellerine izin verir. React ve Babel sürümleri `index.html` içinde sabitlenmiştir. `scripts/` klasörü ve görsel önbellekleri `.vercelignore` ile siteye çıkmaz.
 - Docker kurulumuna dahil değildir. `docker compose` hâlâ `frontend/` (Kıvam) arayüzünü sunar.
@@ -75,7 +77,7 @@ Kart gerektirmeyen ücretsiz planlarla üç parça ayrı yerlerde çalışır:
 **2. Backend (Render)**
 1. render.com > **New + > Blueprint** > GitHub reposunu seçin. `render.yaml` okunur.
 2. İstenen `DB_HOST`, `DB_USER`, `DB_PASSWORD` alanlarına TiDB değerlerini girin, **Apply**. `JWT_SECRET`'ı Render kendisi üretir.
-3. İlk açılışta tablolar kurulur ve 3.320 tarif aktarılır (birkaç dakika). Loglarda `✓` satırlarını görün; sonra `https://lezzetai-api.onrender.com/api/health` `ok` dönmelidir.
+3. İlk açılışta tablolar kurulur ve 3.350 tarif aktarılır (birkaç dakika). Loglarda `✓` satırlarını görün; sonra `https://lezzetai-api.onrender.com/api/health` `ok` dönmelidir.
 4. Servis adresi farklıysa (ad alınmışsa Render ek getirir) `frontend/vercel.json` içindeki `destination` adresini onunla değiştirip push edin.
 
 **3. Frontend (Vercel)**

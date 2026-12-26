@@ -316190,5 +316190,2481 @@
     "porsiyon_basi_karbonhidrat_g": 6.5,
     "porsiyon_basi_yag_g": 11.5,
     "kalori_kapsama_orani": 85.7
+  },
+  {
+    "tarif_adi": "Pirinç Pilavı",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "pirinç",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 340.0,
+        "kalori_kcal": 1241.0
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 195.7
+      },
+      {
+        "isim": "sıvı yağ",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 13.8,
+        "kalori_kcal": 122.0
+      },
+      {
+        "isim": "su",
+        "miktar": "3",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 600.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Pirinci ılık ve tuzlu suda 15 dakika bekletip nişastası gidene kadar yıkayıp süzün.",
+      "Tencerede tereyağı ve sıvı yağı eritin, süzülen pirinci ekleyip 3-4 dakika şeffaflaşana kadar kavurun.",
+      "Sıcak su ve tuzu ekleyip karıştırın, kaynayınca ocağı en kısığa alıp kapağını kapatın.",
+      "Suyunu tamamen çekince ocaktan alın, üzerine kağıt havlu kapatarak 15 dakika demlendirip servis edin."
+    ],
+    "toplam_kalori_kcal": 1559,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 390,
+    "porsiyon_basi_protein_g": 6.1,
+    "porsiyon_basi_karbonhidrat_g": 68.0,
+    "porsiyon_basi_yag_g": 9.6,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Şehriyeli Pirinç Pilavı",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "pirinç",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 340.0,
+        "kalori_kcal": 1241.0
+      },
+      {
+        "isim": "arpa şehriye",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 31.5,
+        "kalori_kcal": 116.9
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 195.7
+      },
+      {
+        "isim": "sıvı yağ",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 13.8,
+        "kalori_kcal": 122.0
+      },
+      {
+        "isim": "su",
+        "miktar": "3.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 700.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Pirinci yıkayıp 15 dakika ılık suda bekletin ve süzün.",
+      "Tencerede sıvı yağ ve tereyağının yarısıyla arpa şehriyeyi rengi altın sarısı olana kadar kavurun.",
+      "Süzülen pirinci ve kalan tereyağını ekleyip 3 dakika daha kavurun.",
+      "Sıcak su ve tuzu ilave edip kısık ateşte suyunu çekene kadar pişirin, 15 dakika demlendirin."
+    ],
+    "toplam_kalori_kcal": 1676,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 419,
+    "porsiyon_basi_protein_g": 7.1,
+    "porsiyon_basi_karbonhidrat_g": 73.9,
+    "porsiyon_basi_yag_g": 9.7,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Bulgur Pilavı",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "bulgur",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 1026.0
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 195.7
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 13.7,
+        "kalori_kcal": 120.7
+      },
+      {
+        "isim": "su",
+        "miktar": "4",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 800.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Tencerede tereyağı ve zeytinyağını eritin.",
+      "Yıkanıp süzülen pilavlık bulguru ekleyip 2-3 dakika kavurun.",
+      "Sıcak su ve tuzu ekleyip kapağını kapatın, kısık ateşte suyunu çekene kadar pişirin.",
+      "Ocaktan alıp 10 dakika demlendirdikten sonra servis edin."
+    ],
+    "toplam_kalori_kcal": 1342,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 336,
+    "porsiyon_basi_protein_g": 9.3,
+    "porsiyon_basi_karbonhidrat_g": 56.9,
+    "porsiyon_basi_yag_g": 9.9,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Domatesli Bulgur Pilavı",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "bulgur",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 1026.0
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "yeşil biber",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 40.0,
+        "kalori_kcal": 8.0
+      },
+      {
+        "isim": "domates",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 240.0,
+        "kalori_kcal": 43.2
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 13.7,
+        "kalori_kcal": 97.9
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 241.3
+      },
+      {
+        "isim": "su",
+        "miktar": "3.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 700.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "karabiber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Yemeklik doğranmış soğan ve yeşil biberi zeytinyağı ve tereyağında pembeleşene kadar kavurun.",
+      "Domates salçasını ve küp doğranmış domatesleri ekleyip 3-4 dakika pişirin.",
+      "Bulguru ilave edip karıştırın, ardından sıcak su, tuz ve karabiberi ekleyin.",
+      "Kısık ateşte suyunu çekene kadar pişirip 10 dakika demlendirin."
+    ],
+    "toplam_kalori_kcal": 1480,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 370,
+    "porsiyon_basi_protein_g": 10.4,
+    "porsiyon_basi_karbonhidrat_g": 63.5,
+    "porsiyon_basi_yag_g": 10.8,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Salçalı Makarna",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 5,
+    "pisirme_suresi_dk": 15,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "makarna",
+        "miktar": "1",
+        "birim": "paket",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 500.0,
+        "kalori_kcal": 1855.0
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 33.0,
+        "kalori_kcal": 27.1
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 195.7
+      },
+      {
+        "isim": "sıvı yağ",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 27.6,
+        "kalori_kcal": 244.0
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "1",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 5.0,
+        "kalori_kcal": 7.5
+      },
+      {
+        "isim": "su",
+        "miktar": "1",
+        "birim": "litre",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 1000.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "kuru nane",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 1.2,
+        "kalori_kcal": 3.6
+      }
+    ],
+    "yapilis_adimlari": [
+      "Bol tuzlu kaynar suda makarnayı 8-10 dakika haşlayıp bir kepçe suyundan ayırarak süzün.",
+      "Aynı tencerede tereyağı ve sıvı yağda rendelenmiş sarımsak ile domates salçasını kokusu çıkana kadar kavurun.",
+      "Ayırdığınız makarna suyundan yarım su bardağı ekleyip sosu açın ve kuru naneyi ilave edin.",
+      "Süzülen makarnayı sosla harmanlayıp sıcak servis edin."
+    ],
+    "toplam_kalori_kcal": 2333,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 583,
+    "porsiyon_basi_protein_g": 16.8,
+    "porsiyon_basi_karbonhidrat_g": 95.9,
+    "porsiyon_basi_yag_g": 14.4,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Yoğurtlu Makarna",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 5,
+    "pisirme_suresi_dk": 15,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "makarna",
+        "miktar": "1",
+        "birim": "paket",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 500.0,
+        "kalori_kcal": 1855.0
+      },
+      {
+        "isim": "yoğurt",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 412.0,
+        "kalori_kcal": 251.3
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "2",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 10.0,
+        "kalori_kcal": 14.9
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 195.7
+      },
+      {
+        "isim": "kırmızı pul biber",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 4.5,
+        "kalori_kcal": 12.7
+      },
+      {
+        "isim": "kuru nane",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 1.2,
+        "kalori_kcal": 3.6
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Makarnayı tuzlu kaynar suda haşlayıp süzün ve ılınmaya bırakın.",
+      "Yoğurdu ezilmiş sarımsak ve bir tutam tuzla pürüzsüz olana kadar çırpın.",
+      "Küçük bir tavada tereyağını kızdırıp kırmızı pul biber ve kuru naneyi yakmadan çevirin.",
+      "Ilınan makarnayı sarımsaklı yoğurtla karıştırıp üzerine kızgın tereyağlı sosu gezdirin."
+    ],
+    "toplam_kalori_kcal": 2333,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 583,
+    "porsiyon_basi_protein_g": 20.3,
+    "porsiyon_basi_karbonhidrat_g": 100.1,
+    "porsiyon_basi_yag_g": 11.0,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Kıymalı Makarna",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "makarna",
+        "miktar": "1",
+        "birim": "paket",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 500.0,
+        "kalori_kcal": 1855.0
+      },
+      {
+        "isim": "kıyma",
+        "miktar": "250",
+        "birim": "gr",
+        "malzeme_kategorisi": "Et & Şarküteri",
+        "tahmini_gram": 250.0,
+        "kalori_kcal": 625.0
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "domates",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 240.0,
+        "kalori_kcal": 43.2
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 41.0,
+        "kalori_kcal": 362.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "karabiber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Makarnayı tuzlu kaynar suda haşlayıp süzün.",
+      "Tavada zeytinyağı ile ince doğranmış soğanı kavurun, ardından kıymayı ekleyip suyunu çekene kadar pişirin.",
+      "Domates salçası, rendelenmiş domates, tuz ve karabiberi ekleyip 8-10 dakika sosu koyulaştırın.",
+      "Haşlanan makarnanın üzerine kıymalı sosu gezdirerek servis edin."
+    ],
+    "toplam_kalori_kcal": 2949,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 737,
+    "porsiyon_basi_protein_g": 28.0,
+    "porsiyon_basi_karbonhidrat_g": 99.8,
+    "porsiyon_basi_yag_g": 24.8,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Domates Soslu Makarna",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 15,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "makarna",
+        "miktar": "1",
+        "birim": "paket",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 500.0,
+        "kalori_kcal": 1855.0
+      },
+      {
+        "isim": "domates",
+        "miktar": "4",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 480.0,
+        "kalori_kcal": 86.4
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "2",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 10.0,
+        "kalori_kcal": 14.9
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 41.0,
+        "kalori_kcal": 362.0
+      },
+      {
+        "isim": "fesleğen",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 0.6
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "karabiber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Makarnayı tuzlu kaynar suda haşlayıp süzün.",
+      "Tavada zeytinyağı ve ince kıyılmış sarımsağı 1 dakika çevirip rendelenmiş domatesleri ekleyin.",
+      "Tuz, karabiber ve fesleğen ekleyip sos hafifçe koyulaşana kadar 10 dakika pişirin.",
+      "Makarnayı domates sosuyla karıştırıp sıcak servis edin."
+    ],
+    "toplam_kalori_kcal": 2325,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 581,
+    "porsiyon_basi_protein_g": 17.6,
+    "porsiyon_basi_karbonhidrat_g": 99.7,
+    "porsiyon_basi_yag_g": 12.4,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "İmam Bayıldı",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 35,
+    "zorluk": "orta",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "patlıcan",
+        "miktar": "4",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 1000.0,
+        "kalori_kcal": 250.0
+      },
+      {
+        "isim": "soğan",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 220.0,
+        "kalori_kcal": 88.0
+      },
+      {
+        "isim": "domates",
+        "miktar": "3",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 360.0,
+        "kalori_kcal": 64.8
+      },
+      {
+        "isim": "yeşil biber",
+        "miktar": "3",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 60.0,
+        "kalori_kcal": 12.0
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "4",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 20.0,
+        "kalori_kcal": 29.8
+      },
+      {
+        "isim": "maydanoz",
+        "miktar": "1",
+        "birim": "tutam",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 3.0,
+        "kalori_kcal": 1.1
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "5",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 68.2,
+        "kalori_kcal": 603.3
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 4.2,
+        "kalori_kcal": 16.4
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "su",
+        "miktar": "1",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 200.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Patlıcanları alacalı soyup acısının çıkması için tuzlu suda 15 dakika bekletin, kurulayıp hafifçe kızartın veya fırınlayın.",
+      "Tavada zeytinyağı ile piyazlık doğranmış soğan, sarımsak ve yeşil biberi yumuşayana kadar soteleyin.",
+      "Küp doğranmış domates, toz şeker, tuz ve ince kıyılmış maydanozu ekleyip 5 dakika pişirin.",
+      "Patlıcanların ortasını yarıp iç harcı doldurun, tencereye dizip 1 su bardağı sıcak suyla kısık ateşte 25 dakika pişirin."
+    ],
+    "toplam_kalori_kcal": 1065,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 266,
+    "porsiyon_basi_protein_g": 4.4,
+    "porsiyon_basi_karbonhidrat_g": 26.8,
+    "porsiyon_basi_yag_g": 17.9,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Tavuk Sote",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 25,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tava",
+    "malzemeler": [
+      {
+        "isim": "tavuk göğsü",
+        "miktar": "500",
+        "birim": "gr",
+        "malzeme_kategorisi": "Et & Şarküteri",
+        "tahmini_gram": 500.0,
+        "kalori_kcal": 600.0
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "yeşil biber",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 40.0,
+        "kalori_kcal": 8.0
+      },
+      {
+        "isim": "kapya biber",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 150.0,
+        "kalori_kcal": 46.5
+      },
+      {
+        "isim": "domates",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 240.0,
+        "kalori_kcal": 43.2
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "2",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 10.0,
+        "kalori_kcal": 14.9
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 41.0,
+        "kalori_kcal": 362.0
+      },
+      {
+        "isim": "kekik",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 1.5,
+        "kalori_kcal": 4.1
+      },
+      {
+        "isim": "karabiber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.3
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Kuşbaşı doğranmış tavuk göğsünü kızgın tavada zeytinyağıyla suyunu salıp çekene kadar soteleyin.",
+      "Yemeklik doğranmış soğan, sarımsak, yeşil biber ve kapya biberi ekleyip 5 dakika kavurun.",
+      "Salça ve küp doğranmış domatesleri ilave edip baharatları ve tuzu ekleyin.",
+      "Kapağı kapalı şekilde kısık ateşte 12-15 dakika pişirip sıcak servis edin."
+    ],
+    "toplam_kalori_kcal": 1143,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 286,
+    "porsiyon_basi_protein_g": 29.9,
+    "porsiyon_basi_karbonhidrat_g": 9.9,
+    "porsiyon_basi_yag_g": 13.8,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Patlıcan Musakka",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 30,
+    "zorluk": "orta",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "patlıcan",
+        "miktar": "4",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 1000.0,
+        "kalori_kcal": 250.0
+      },
+      {
+        "isim": "kıyma",
+        "miktar": "300",
+        "birim": "gr",
+        "malzeme_kategorisi": "Et & Şarküteri",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 750.0
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "yeşil biber",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 40.0,
+        "kalori_kcal": 8.0
+      },
+      {
+        "isim": "domates",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 240.0,
+        "kalori_kcal": 43.2
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "2",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 10.0,
+        "kalori_kcal": 14.9
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "sıvı yağ",
+        "miktar": "4",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 55.2,
+        "kalori_kcal": 488.0
+      },
+      {
+        "isim": "su",
+        "miktar": "1",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 200.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "karabiber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Alacalı soyulup halka doğranmış patlıcanları tuzlu suda bekletip kurulayın ve hafifçe kızartın.",
+      "Ayrı tavada soğan, biber ve kıymayı kavurup sarımsak, salça, domates ve baharatları ekleyin.",
+      "Tencereye patlıcanları dizin, üzerine kıymalı harcı yayın ve 1 su bardağı sıcak su ekleyin.",
+      "Kısık ateşte 20 dakika pişirip sıcak servis edin."
+    ],
+    "toplam_kalori_kcal": 1618,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 404,
+    "porsiyon_basi_protein_g": 16.6,
+    "porsiyon_basi_karbonhidrat_g": 22.1,
+    "porsiyon_basi_yag_g": 29.5,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Türlü",
+    "kategori": "ana yemek",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 35,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "patlıcan",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 500.0,
+        "kalori_kcal": 125.0
+      },
+      {
+        "isim": "kabak",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 400.0,
+        "kalori_kcal": 68.0
+      },
+      {
+        "isim": "patates",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 231.0
+      },
+      {
+        "isim": "taze fasulye",
+        "miktar": "200",
+        "birim": "gr",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 200.0,
+        "kalori_kcal": 62.0
+      },
+      {
+        "isim": "yeşil biber",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 40.0,
+        "kalori_kcal": 8.0
+      },
+      {
+        "isim": "domates",
+        "miktar": "3",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 360.0,
+        "kalori_kcal": 64.8
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "3",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 15.0,
+        "kalori_kcal": 22.4
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "4",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 54.6,
+        "kalori_kcal": 482.7
+      },
+      {
+        "isim": "su",
+        "miktar": "1.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Tencerede zeytinyağı ile doğranmış soğan, sarımsak ve salçayı kavurun.",
+      "Küp doğranmış patates, taze fasulye, patlıcan, kabak ve biberleri ekleyip 3 dakika çevirin.",
+      "Üzerine doğranmış domatesleri, tuzu ve sıcak suyu ekleyip kapağını kapatın.",
+      "Sebzeler yumuşayana kadar kısık ateşte yaklaşık 30-35 dakika pişirin."
+    ],
+    "toplam_kalori_kcal": 1121,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 280,
+    "porsiyon_basi_protein_g": 6.5,
+    "porsiyon_basi_karbonhidrat_g": 35.3,
+    "porsiyon_basi_yag_g": 14.6,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Domates Çorbası",
+    "kategori": "çorba",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "domates",
+        "miktar": "5",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 600.0,
+        "kalori_kcal": 108.0
+      },
+      {
+        "isim": "un",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 60.1
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.3,
+        "kalori_kcal": 195.7
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "süt",
+        "miktar": "1",
+        "birim": "çay bardağı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 103.0,
+        "kalori_kcal": 62.8
+      },
+      {
+        "isim": "su",
+        "miktar": "4",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 800.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "kaşar peyniri",
+        "miktar": "4",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 27.0,
+        "kalori_kcal": 99.9
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "karabiber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Tencerede tereyağını eritip unu kokusu çıkana kadar 2 dakika kavurun.",
+      "Domates salçası ve rendelenmiş domatesleri ekleyip 3-4 dakika karıştırarak pişirin.",
+      "Sıcak suyu azar azar ekleyip topak kalmayacak şekilde çırpın ve 15 dakika kaynatın.",
+      "Blenderdan geçirip sütü, tuzu ve karabiberi ekleyin; 2 dakika daha kaynatıp üzerinde rendelenmiş kaşar peyniriyle servis edin."
+    ],
+    "toplam_kalori_kcal": 546,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 137,
+    "porsiyon_basi_protein_g": 4.6,
+    "porsiyon_basi_karbonhidrat_g": 11.5,
+    "porsiyon_basi_yag_g": 8.7,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Haşlanmış Yumurta",
+    "kategori": "kahvaltı",
+    "porsiyon": "2 Kişilik",
+    "hazirlik_suresi_dk": 2,
+    "pisirme_suresi_dk": 8,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "yumurta",
+        "miktar": "4",
+        "birim": "adet",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 200.0,
+        "kalori_kcal": 286.0
+      },
+      {
+        "isim": "su",
+        "miktar": "3",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 600.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 6.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "kırmızı pul biber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.2,
+        "kalori_kcal": 6.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Oda sıcaklığındaki yumurtaları küçük bir tencereye koyup üzerini geçecek kadar soğuk su ve bir tutam tuz ekleyin.",
+      "Su kaynamaya başladıktan sonra rafadan için 4 dakika, kayısı kıvamı için 6 dakika, tam katı için 8-9 dakika haşlayın.",
+      "Sıcak sudan alıp soğuk sudan geçirerek kabuklarını soyun, pul biber ve tuzla servis edin."
+    ],
+    "toplam_kalori_kcal": 292,
+    "porsiyon_sayisi": 2.0,
+    "porsiyon_basi_kalori_kcal": 146,
+    "porsiyon_basi_protein_g": 12.7,
+    "porsiyon_basi_karbonhidrat_g": 1.3,
+    "porsiyon_basi_yag_g": 9.6,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Kaşarlı Tost",
+    "kategori": "kahvaltı",
+    "porsiyon": "1 Kişilik",
+    "hazirlik_suresi_dk": 3,
+    "pisirme_suresi_dk": 5,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tost makinesi",
+    "malzemeler": [
+      {
+        "isim": "tost ekmeği",
+        "miktar": "2",
+        "birim": "dilim",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 60.0,
+        "kalori_kcal": 159.0
+      },
+      {
+        "isim": "kaşar peyniri",
+        "miktar": "3",
+        "birim": "dilim",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 75.0,
+        "kalori_kcal": 277.5
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 9.1,
+        "kalori_kcal": 65.2
+      }
+    ],
+    "yapilis_adimlari": [
+      "Tost ekmeklerinin arasına kaşar peyniri dilimlerini yerleştirin.",
+      "Isıtılmış tost makinesine koyup peynir eriyip ekmekler kızarana kadar 4-5 dakika bastırarak pişirin.",
+      "Sıcakken üzerine tereyağı sürüp servis edin."
+    ],
+    "toplam_kalori_kcal": 502,
+    "porsiyon_sayisi": 1.0,
+    "porsiyon_basi_kalori_kcal": 502,
+    "porsiyon_basi_protein_g": 24.2,
+    "porsiyon_basi_karbonhidrat_g": 30.5,
+    "porsiyon_basi_yag_g": 31.0,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Karışık Tost",
+    "kategori": "kahvaltı",
+    "porsiyon": "1 Kişilik",
+    "hazirlik_suresi_dk": 5,
+    "pisirme_suresi_dk": 6,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tost makinesi",
+    "malzemeler": [
+      {
+        "isim": "tost ekmeği",
+        "miktar": "2",
+        "birim": "dilim",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 60.0,
+        "kalori_kcal": 159.0
+      },
+      {
+        "isim": "kaşar peyniri",
+        "miktar": "2",
+        "birim": "dilim",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 50.0,
+        "kalori_kcal": 185.0
+      },
+      {
+        "isim": "sucuk",
+        "miktar": "6",
+        "birim": "dilim",
+        "malzeme_kategorisi": "Et & Şarküteri",
+        "tahmini_gram": 48.0,
+        "kalori_kcal": 217.0
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 5.5,
+        "kalori_kcal": 4.5
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 9.1,
+        "kalori_kcal": 65.2
+      }
+    ],
+    "yapilis_adimlari": [
+      "Sucuk dilimlerini ısınmış tost makinesinde 1 dakika ön pişirme yapın.",
+      "Tost ekmeğinin içine ince bir kat salça sürüp kaşar peyniri ve sucukları yerleştirin.",
+      "Tost makinesinde kızarıp kaşar eriyene kadar pişirin, üzerine tereyağı sürerek sıcak servis edin."
+    ],
+    "toplam_kalori_kcal": 631,
+    "porsiyon_sayisi": 1.0,
+    "porsiyon_basi_kalori_kcal": 631,
+    "porsiyon_basi_protein_g": 27.8,
+    "porsiyon_basi_karbonhidrat_g": 32.2,
+    "porsiyon_basi_yag_g": 43.0,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Su Böreği",
+    "kategori": "atıştırmalık",
+    "porsiyon": "8 Kişilik",
+    "hazirlik_suresi_dk": 35,
+    "pisirme_suresi_dk": 40,
+    "zorluk": "zor",
+    "pisirme_yontemi": "fırın",
+    "malzemeler": [
+      {
+        "isim": "yufka",
+        "miktar": "5",
+        "birim": "adet",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 800.0,
+        "kalori_kcal": 2280.0
+      },
+      {
+        "isim": "beyaz peynir",
+        "miktar": "300",
+        "birim": "gr",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 792.0
+      },
+      {
+        "isim": "maydanoz",
+        "miktar": "1",
+        "birim": "demet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 50.0,
+        "kalori_kcal": 18.0
+      },
+      {
+        "isim": "yumurta",
+        "miktar": "3",
+        "birim": "adet",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 150.0,
+        "kalori_kcal": 214.5
+      },
+      {
+        "isim": "süt",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 412.0,
+        "kalori_kcal": 251.3
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "100",
+        "birim": "gr",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 100.0,
+        "kalori_kcal": 717.0
+      },
+      {
+        "isim": "sıvı yağ",
+        "miktar": "0.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 92.0,
+        "kalori_kcal": 813.3
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 6.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Yumurta, süt, eritilmiş tereyağı, sıvı yağ ve tuzu derin bir kapta çırpın.",
+      "Beyaz peyniri ufalayıp ince kıyılmış maydanozla karıştırın.",
+      "Yağlanmış fırın tepsisine yufkaları aralarına sos sürerek serin; orta kata peynirli harcı yayın.",
+      "Kalan sosu böreğin üzerine döküp 180 derece fırında üzeri nar gibi kızarana kadar 35-40 dakika pişirin."
+    ],
+    "toplam_kalori_kcal": 5086,
+    "porsiyon_sayisi": 8.0,
+    "porsiyon_basi_kalori_kcal": 636,
+    "porsiyon_basi_protein_g": 18.6,
+    "porsiyon_basi_karbonhidrat_g": 62.5,
+    "porsiyon_basi_yag_g": 34.5,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Çoban Salata",
+    "kategori": "salata",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 0,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "çiğ",
+    "malzemeler": [
+      {
+        "isim": "domates",
+        "miktar": "3",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 360.0,
+        "kalori_kcal": 64.8
+      },
+      {
+        "isim": "salatalık",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 45.0
+      },
+      {
+        "isim": "yeşil biber",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 40.0,
+        "kalori_kcal": 8.0
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "maydanoz",
+        "miktar": "1",
+        "birim": "tutam",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 3.0,
+        "kalori_kcal": 1.1
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 41.0,
+        "kalori_kcal": 362.0
+      },
+      {
+        "isim": "limon suyu",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 30.0,
+        "kalori_kcal": 6.6
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 6.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Domates, salatalık, yeşil biber ve soğanı küçük küpler hâlinde doğrayın.",
+      "İnce kıyılmış maydanozu ekleyip geniş bir salata kasesinde harmanlayın.",
+      "Zeytinyağı, limon suyu ve tuzu ekleyip karıştırarak hemen servis edin."
+    ],
+    "toplam_kalori_kcal": 531,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 133,
+    "porsiyon_basi_protein_g": 1.8,
+    "porsiyon_basi_karbonhidrat_g": 9.8,
+    "porsiyon_basi_yag_g": 10.6,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Mevsim Salata",
+    "kategori": "salata",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 0,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "çiğ",
+    "malzemeler": [
+      {
+        "isim": "marul",
+        "miktar": "0.5",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 200.0,
+        "kalori_kcal": 30.0
+      },
+      {
+        "isim": "havuç",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 140.0,
+        "kalori_kcal": 57.4
+      },
+      {
+        "isim": "mor lahana",
+        "miktar": "0.25",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 250.0,
+        "kalori_kcal": 77.5
+      },
+      {
+        "isim": "salatalık",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 150.0,
+        "kalori_kcal": 22.5
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 41.0,
+        "kalori_kcal": 362.0
+      },
+      {
+        "isim": "limon suyu",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 30.0,
+        "kalori_kcal": 6.6
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 6.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Marulu yıkayıp iri doğrayın, havucu rendeleyin ve mor lahanayı ince kıyın.",
+      "Dilimlenmiş salatalıkla tüm sebzeleri salata kasesinde birleştirin.",
+      "Zeytinyağı, limon suyu ve tuz ekleyip karıştırarak servis edin."
+    ],
+    "toplam_kalori_kcal": 556,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 139,
+    "porsiyon_basi_protein_g": 2.2,
+    "porsiyon_basi_karbonhidrat_g": 11.3,
+    "porsiyon_basi_yag_g": 10.6,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Kısır",
+    "kategori": "salata",
+    "porsiyon": "6 Kişilik",
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 0,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "demleme",
+    "malzemeler": [
+      {
+        "isim": "ince bulgur",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 1026.0
+      },
+      {
+        "isim": "su",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 400.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "biber salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 14.8
+      },
+      {
+        "isim": "taze soğan",
+        "miktar": "5",
+        "birim": "sap",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 75.0,
+        "kalori_kcal": 24.0
+      },
+      {
+        "isim": "maydanoz",
+        "miktar": "0.5",
+        "birim": "demet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 25.0,
+        "kalori_kcal": 9.0
+      },
+      {
+        "isim": "domates",
+        "miktar": "2",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 240.0,
+        "kalori_kcal": 43.2
+      },
+      {
+        "isim": "salatalık",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 150.0,
+        "kalori_kcal": 22.5
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "4",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 54.6,
+        "kalori_kcal": 482.7
+      },
+      {
+        "isim": "nar ekşisi",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 39.0,
+        "kalori_kcal": 105.3
+      },
+      {
+        "isim": "limon suyu",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 30.0,
+        "kalori_kcal": 6.6
+      },
+      {
+        "isim": "kırmızı pul biber",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 4.5,
+        "kalori_kcal": 12.7
+      },
+      {
+        "isim": "kimyon",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 2.0,
+        "kalori_kcal": 7.5
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "İnce bulguru derin bir kaba alıp üzerine 2 su bardağı kaynar su dökün ve kapağını kapatarak 15 dakika şişmeye bırakın.",
+      "Domates ve biber salçası, zeytinyağı, nar ekşisi, limon suyu, tuz ve baharatları ekleyip bulgura iyice yedirin.",
+      "İnce doğranmış taze soğan, maydanoz, domates ve salatalığı ilave edip karıştırın.",
+      "Marul yapraklarıyla birlikte servis edin."
+    ],
+    "toplam_kalori_kcal": 1768,
+    "porsiyon_sayisi": 6.0,
+    "porsiyon_basi_kalori_kcal": 295,
+    "porsiyon_basi_protein_g": 7.4,
+    "porsiyon_basi_karbonhidrat_g": 47.8,
+    "porsiyon_basi_yag_g": 10.1,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Mercimek Köftesi",
+    "kategori": "atıştırmalık",
+    "porsiyon": "6 Kişilik",
+    "hazirlik_suresi_dk": 20,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "orta",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "kırmızı mercimek",
+        "miktar": "1",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 160.0,
+        "kalori_kcal": 572.8
+      },
+      {
+        "isim": "ince bulgur",
+        "miktar": "1.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 225.0,
+        "kalori_kcal": 769.5
+      },
+      {
+        "isim": "soğan",
+        "miktar": "1",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 110.0,
+        "kalori_kcal": 44.0
+      },
+      {
+        "isim": "domates salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 13.5
+      },
+      {
+        "isim": "biber salçası",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 14.8
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "4",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 54.6,
+        "kalori_kcal": 482.7
+      },
+      {
+        "isim": "taze soğan",
+        "miktar": "4",
+        "birim": "sap",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 60.0,
+        "kalori_kcal": 19.2
+      },
+      {
+        "isim": "maydanoz",
+        "miktar": "0.5",
+        "birim": "demet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 25.0,
+        "kalori_kcal": 9.0
+      },
+      {
+        "isim": "limon suyu",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 30.0,
+        "kalori_kcal": 6.6
+      },
+      {
+        "isim": "kimyon",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 2.0,
+        "kalori_kcal": 7.5
+      },
+      {
+        "isim": "kırmızı pul biber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.2,
+        "kalori_kcal": 6.3
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "su",
+        "miktar": "3",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 600.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Yıkanmış kırmızı mercimeği 3 su bardağı su ile iyice yumuşayıp suyunu hafif çekene kadar haşlayın.",
+      "Ocaktan alıp ince bulguru ekleyin, karıştırıp kapağını kapatarak 15 dakika demlendirin.",
+      "Tavada zeytinyağı ile ince doğranmış soğanı ve salçaları kavurup bulgurlu karışıma ekleyin.",
+      "Baharatlar, limon suyu, taze soğan ve maydanozu katıp yoğurun, elinizle sıkarak şekil verip servis edin."
+    ],
+    "toplam_kalori_kcal": 1946,
+    "porsiyon_sayisi": 6.0,
+    "porsiyon_basi_kalori_kcal": 324,
+    "porsiyon_basi_protein_g": 11.8,
+    "porsiyon_basi_karbonhidrat_g": 49.7,
+    "porsiyon_basi_yag_g": 10.4,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Patates Salatası",
+    "kategori": "salata",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 20,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "haşlama",
+    "malzemeler": [
+      {
+        "isim": "patates",
+        "miktar": "4",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 600.0,
+        "kalori_kcal": 462.0
+      },
+      {
+        "isim": "taze soğan",
+        "miktar": "4",
+        "birim": "sap",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 60.0,
+        "kalori_kcal": 19.2
+      },
+      {
+        "isim": "maydanoz",
+        "miktar": "0.5",
+        "birim": "demet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 25.0,
+        "kalori_kcal": 9.0
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "4",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 54.6,
+        "kalori_kcal": 482.7
+      },
+      {
+        "isim": "limon suyu",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 45.0,
+        "kalori_kcal": 9.9
+      },
+      {
+        "isim": "sumak",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 4.5,
+        "kalori_kcal": 10.8
+      },
+      {
+        "isim": "kırmızı pul biber",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 2.2,
+        "kalori_kcal": 6.3
+      },
+      {
+        "isim": "tuz",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 12.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Patatesleri kabuklu olarak haşlayın, soyup ılındıktan sonra küp küp doğrayın.",
+      "İnce kıyılmış taze soğan ve maydanozu patateslere ekleyin.",
+      "Zeytinyağı, limon suyu, sumak, pul biber ve tuzu karıştırıp salataya gezdirerek harmanlayın."
+    ],
+    "toplam_kalori_kcal": 1000,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 250,
+    "porsiyon_basi_protein_g": 3.6,
+    "porsiyon_basi_karbonhidrat_g": 28.6,
+    "porsiyon_basi_yag_g": 14.1,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Haydari",
+    "kategori": "salata",
+    "porsiyon": "4 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 2,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "çiğ",
+    "malzemeler": [
+      {
+        "isim": "süzme yoğurt",
+        "miktar": "1.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 330.0,
+        "kalori_kcal": 363.0
+      },
+      {
+        "isim": "beyaz peynir",
+        "miktar": "50",
+        "birim": "gr",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 50.0,
+        "kalori_kcal": 132.0
+      },
+      {
+        "isim": "sarımsak",
+        "miktar": "1",
+        "birim": "diş",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 5.0,
+        "kalori_kcal": 7.5
+      },
+      {
+        "isim": "dereotu",
+        "miktar": "1",
+        "birim": "tutam",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 3.0,
+        "kalori_kcal": 1.3
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 13.7,
+        "kalori_kcal": 97.9
+      },
+      {
+        "isim": "kuru nane",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 7.1
+      },
+      {
+        "isim": "zeytinyağı",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 13.7,
+        "kalori_kcal": 120.7
+      },
+      {
+        "isim": "tuz",
+        "miktar": "0.5",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 3.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Küçük tavada tereyağını eritip kuru naneyi 10 saniye kokusu çıkana kadar çevirin ve soğutun.",
+      "Süzme yoğurt, çatalla ezilmiş beyaz peynir, rendelenmiş sarımsak, ince kıyılmış dereotu ve tuzu karıştırın.",
+      "Naneli tereyağını ekleyip harmanlayın, servis tabağına alıp üzerine zeytinyağı gezdirin."
+    ],
+    "toplam_kalori_kcal": 729,
+    "porsiyon_sayisi": 4.0,
+    "porsiyon_basi_kalori_kcal": 182,
+    "porsiyon_basi_protein_g": 9.4,
+    "porsiyon_basi_karbonhidrat_g": 4.6,
+    "porsiyon_basi_yag_g": 13.8,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Sütlaç",
+    "kategori": "tatlı",
+    "porsiyon": "6 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 30,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "süt",
+        "miktar": "1",
+        "birim": "litre",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 1030.0,
+        "kalori_kcal": 628.3
+      },
+      {
+        "isim": "pirinç",
+        "miktar": "0.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 85.0,
+        "kalori_kcal": 310.2
+      },
+      {
+        "isim": "su",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 400.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "1",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 170.0,
+        "kalori_kcal": 657.9
+      },
+      {
+        "isim": "nişasta",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 18.0,
+        "kalori_kcal": 68.6
+      },
+      {
+        "isim": "vanilya",
+        "miktar": "1",
+        "birim": "paket",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 5.0,
+        "kalori_kcal": 19.0
+      },
+      {
+        "isim": "tarçın",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.2
+      }
+    ],
+    "yapilis_adimlari": [
+      "Yıkanmış pirinci 2 su bardağı suyla iyice yumuşayana kadar haşlayın.",
+      "Sütü ekleyip kaynatın, ardından toz şekeri ilave edip 10 dakika kısık ateşte pişirin.",
+      "Az soğuk sütle açtığınız nişastayı ve vanilyayı ekleyip kıvam alana kadar 5 dakika karıştırarak pişirin.",
+      "Kaselere paylaştırıp soğutun, üzerine tarçın serperek servis edin."
+    ],
+    "toplam_kalori_kcal": 1690,
+    "porsiyon_sayisi": 6.0,
+    "porsiyon_basi_kalori_kcal": 282,
+    "porsiyon_basi_protein_g": 6.5,
+    "porsiyon_basi_karbonhidrat_g": 51.8,
+    "porsiyon_basi_yag_g": 5.8,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Kazandibi",
+    "kategori": "tatlı",
+    "porsiyon": "6 Kişilik",
+    "hazirlik_suresi_dk": 10,
+    "pisirme_suresi_dk": 30,
+    "zorluk": "orta",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "süt",
+        "miktar": "1",
+        "birim": "litre",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 1030.0,
+        "kalori_kcal": 628.3
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "1",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 170.0,
+        "kalori_kcal": 657.9
+      },
+      {
+        "isim": "pirinç unu",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 27.0,
+        "kalori_kcal": 98.8
+      },
+      {
+        "isim": "nişasta",
+        "miktar": "3",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 27.0,
+        "kalori_kcal": 102.9
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "1",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 13.7,
+        "kalori_kcal": 97.9
+      },
+      {
+        "isim": "vanilya",
+        "miktar": "1",
+        "birim": "paket",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 5.0,
+        "kalori_kcal": 19.0
+      },
+      {
+        "isim": "pudra şekeri",
+        "miktar": "2",
+        "birim": "yemek kaşığı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 16.5,
+        "kalori_kcal": 64.2
+      }
+    ],
+    "yapilis_adimlari": [
+      "Süt, toz şeker, pirinç unu ve nişastayı tencerede sürekli karıştırarak koyu muhallebi kıvamına gelene kadar pişirin; vanilyayı ekleyin.",
+      "Geniş bir tepsiyi tereyağıyla yağlayıp tabanına pudra şekeri serpin.",
+      "Muhallebiyi tepsiye döküp ocağın üzerinde çevirerek altını karamelize edin.",
+      "Buzdolabında 3 saat soğutup dilimleyerek rulo şeklinde servis edin."
+    ],
+    "toplam_kalori_kcal": 1669,
+    "porsiyon_sayisi": 6.0,
+    "porsiyon_basi_kalori_kcal": 278,
+    "porsiyon_basi_protein_g": 5.8,
+    "porsiyon_basi_karbonhidrat_g": 47.8,
+    "porsiyon_basi_yag_g": 7.6,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Un Helvası",
+    "kategori": "tatlı",
+    "porsiyon": "6 Kişilik",
+    "hazirlik_suresi_dk": 5,
+    "pisirme_suresi_dk": 25,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "un",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 220.0,
+        "kalori_kcal": 800.8
+      },
+      {
+        "isim": "tereyağı",
+        "miktar": "100",
+        "birim": "gr",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 100.0,
+        "kalori_kcal": 717.0
+      },
+      {
+        "isim": "sıvı yağ",
+        "miktar": "0.5",
+        "birim": "çay bardağı",
+        "malzeme_kategorisi": "Yağ & Sos",
+        "tahmini_gram": 46.0,
+        "kalori_kcal": 406.6
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "1.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 255.0,
+        "kalori_kcal": 986.9
+      },
+      {
+        "isim": "su",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 400.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "ceviz",
+        "miktar": "0.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 50.0,
+        "kalori_kcal": 327.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Şerbet için toz şeker ve sıcak suyu ayrı bir kapta şeker eriyene kadar karıştırın.",
+      "Tencerede tereyağı ve sıvı yağı eritip unu ekleyin, kısık ateşte sürekli karıştırarak rengi koyulaşana kadar 15-20 dakika kavurun.",
+      "İri kırılmış cevizi ekleyip şerbeti dikkatlice dökün ve hızlıca karıştırarak toparlayın.",
+      "Kaşıkla şekil vererek ılık servis edin."
+    ],
+    "toplam_kalori_kcal": 3238,
+    "porsiyon_sayisi": 6.0,
+    "porsiyon_basi_kalori_kcal": 540,
+    "porsiyon_basi_protein_g": 5.2,
+    "porsiyon_basi_karbonhidrat_g": 71.6,
+    "porsiyon_basi_yag_g": 27.0,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Ayran",
+    "kategori": "içecek",
+    "porsiyon": "2 Kişilik",
+    "hazirlik_suresi_dk": 3,
+    "pisirme_suresi_dk": 0,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "çiğ",
+    "malzemeler": [
+      {
+        "isim": "yoğurt",
+        "miktar": "1.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 309.0,
+        "kalori_kcal": 188.5
+      },
+      {
+        "isim": "su",
+        "miktar": "1.5",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 300.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "tuz",
+        "miktar": "0.5",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 3.0,
+        "kalori_kcal": 0.0
+      }
+    ],
+    "yapilis_adimlari": [
+      "Yoğurdu ve tuzu derin bir kapta pürüzsüz olana kadar çırpın.",
+      "Soğuk suyu azar azar ekleyip köpürene kadar çırpmaya devam edin ve bardaklara doldurun."
+    ],
+    "toplam_kalori_kcal": 188,
+    "porsiyon_sayisi": 2.0,
+    "porsiyon_basi_kalori_kcal": 94,
+    "porsiyon_basi_protein_g": 5.4,
+    "porsiyon_basi_karbonhidrat_g": 7.3,
+    "porsiyon_basi_yag_g": 5.1,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Limonata",
+    "kategori": "içecek",
+    "porsiyon": "6 Kişilik",
+    "hazirlik_suresi_dk": 15,
+    "pisirme_suresi_dk": 0,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "çiğ",
+    "malzemeler": [
+      {
+        "isim": "limon",
+        "miktar": "4",
+        "birim": "adet",
+        "malzeme_kategorisi": "Sebze & Meyve",
+        "tahmini_gram": 400.0,
+        "kalori_kcal": 116.0
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "1",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 170.0,
+        "kalori_kcal": 657.9
+      },
+      {
+        "isim": "su",
+        "miktar": "1",
+        "birim": "litre",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 1000.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "taze nane",
+        "miktar": "1",
+        "birim": "tutam",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 3.0,
+        "kalori_kcal": 1.3
+      }
+    ],
+    "yapilis_adimlari": [
+      "Limonların sarı kabuklarını rendeleyip toz şekerle birlikte elinizle 2-3 dakika ovun.",
+      "Limonların suyunu sıkıp şekerli kabuklara ekleyin ve üzerine 1 litre soğuk su dökün.",
+      "Şeker tamamen eriyince ince süzgeçten geçirip taze nane yapraklarıyla soğuk servis edin."
+    ],
+    "toplam_kalori_kcal": 775,
+    "porsiyon_sayisi": 6.0,
+    "porsiyon_basi_kalori_kcal": 129,
+    "porsiyon_basi_protein_g": 0.7,
+    "porsiyon_basi_karbonhidrat_g": 34.6,
+    "porsiyon_basi_yag_g": 0.2,
+    "kalori_kapsama_orani": 100.0
+  },
+  {
+    "tarif_adi": "Türk Kahvesi",
+    "kategori": "içecek",
+    "porsiyon": "2 Kişilik",
+    "hazirlik_suresi_dk": 2,
+    "pisirme_suresi_dk": 4,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "cezve",
+    "malzemeler": [
+      {
+        "isim": "su",
+        "miktar": "2",
+        "birim": "türk kahve fincanı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 140.0,
+        "kalori_kcal": 0.0
+      },
+      {
+        "isim": "türk kahvesi",
+        "miktar": "2",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Temel Gıda",
+        "tahmini_gram": 14.0,
+        "kalori_kcal": 21.0
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "2",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 8.5,
+        "kalori_kcal": 32.9
+      }
+    ],
+    "yapilis_adimlari": [
+      "Cezveye soğuk su, kahve ve isteğe göre toz şekeri koyup iyice karıştırın.",
+      "En kısık ateşte karıştırmadan kabarmasını bekleyin; üstteki köpüğü fincanlara paylaştırın.",
+      "Bir taşım daha kabartıp fincanlara yavaşça dökerek servis edin."
+    ],
+    "toplam_kalori_kcal": 54,
+    "porsiyon_sayisi": 2.0,
+    "porsiyon_basi_kalori_kcal": 27,
+    "porsiyon_basi_protein_g": 0.0,
+    "porsiyon_basi_karbonhidrat_g": 4.2,
+    "porsiyon_basi_yag_g": 0.0,
+    "kalori_kapsama_orani": 66.7
+  },
+  {
+    "tarif_adi": "Salep",
+    "kategori": "içecek",
+    "porsiyon": "2 Kişilik",
+    "hazirlik_suresi_dk": 3,
+    "pisirme_suresi_dk": 10,
+    "zorluk": "kolay",
+    "pisirme_yontemi": "tencere",
+    "malzemeler": [
+      {
+        "isim": "süt",
+        "miktar": "2",
+        "birim": "su bardağı",
+        "malzeme_kategorisi": "Süt Ürünleri",
+        "tahmini_gram": 412.0,
+        "kalori_kcal": 251.3
+      },
+      {
+        "isim": "nişasta",
+        "miktar": "1",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Bakliyat & Tahıl",
+        "tahmini_gram": 6.0,
+        "kalori_kcal": 22.9
+      },
+      {
+        "isim": "toz şeker",
+        "miktar": "2",
+        "birim": "tatlı kaşığı",
+        "malzeme_kategorisi": "Tatlı & Kuruyemiş",
+        "tahmini_gram": 17.0,
+        "kalori_kcal": 65.8
+      },
+      {
+        "isim": "tarçın",
+        "miktar": "1",
+        "birim": "çay kaşığı",
+        "malzeme_kategorisi": "Baharat & Katkı",
+        "tahmini_gram": 2.5,
+        "kalori_kcal": 6.2
+      }
+    ],
+    "yapilis_adimlari": [
+      "Soğuk süt, toz şeker ve nişastayı küçük bir tencerede pürüzsüz olana kadar çırpın.",
+      "Orta-kısık ateşte sürekli karıştırarak kıvam alıp kaynayana kadar 8-10 dakika pişirin.",
+      "Fincanlara döküp üzerine bol tarçın serperek sıcak servis edin."
+    ],
+    "toplam_kalori_kcal": 346,
+    "porsiyon_sayisi": 2.0,
+    "porsiyon_basi_kalori_kcal": 173,
+    "porsiyon_basi_protein_g": 6.7,
+    "porsiyon_basi_karbonhidrat_g": 22.1,
+    "porsiyon_basi_yag_g": 6.8,
+    "kalori_kapsama_orani": 100.0
   }
 ]

@@ -1,4 +1,4 @@
-// Ekip veri reposundaki nihai veriyi (3.320 tarif) MySQL'e aktarır.
+// Ekip veri reposundaki nihai veriyi (3.350 tarif) MySQL'e aktarır.
 // Kullanım: node scripts/import-team-data.js <ekip-repo-klasörü> [--replace]
 //   Okunan dosyalar:
 //     data/recipes_with_calories.json        tarifler, malzemeler, kalori/makrolar
